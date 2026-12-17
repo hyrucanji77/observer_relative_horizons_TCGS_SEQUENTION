@@ -1,0 +1,2286 @@
+Chapter 1: String Theory Has Failed
+0:00
+0 seconds
+We live in the wrong kind of world to be described  by string theory. No physicist has ever won a big  
+0:07
+7 seconds
+prize for string theory. I can tell you with  absolute certainty that it is not the real  
+0:12
+12 seconds
+world that we live in. So we need to start over.  In a groundbreaking revelation, Leonard Susskind,  
+0:21
+21 seconds
+one of the founding fathers of string theory  and professor of theoretical physics at Stanford  
+0:26
+26 seconds
+University, makes a stunning admission. String  theory has failed, and many physicists don't know  
+0:34
+34 seconds
+what to do. They're scared. They might not  get a job. The theory that once promised to  
+0:39
+39 seconds
+unify physics has instead generated 10 to the 500  different possible solutions, or vacuum states.  
+0:47
+47 seconds
+Some theorists maintain that each mathematical  solution corresponds to a physical reality,  
+0:52
+52 seconds
+a legion of multiverses. However, the extensive  efforts to tame this so-called landscape through,  
+0:58
+58 seconds
+for instance, KKLT vacua stabilization  mechanisms, suggest an implicit acknowledgment  
+1:04
+1 minute, 4 seconds
+that the multitude of universes is senseless.  I'm Curt Jaimungal, and on this channel,   I explore unification in physics and philosophy  using my background in mathematical physics from  
+1:15
+1 minute, 15 seconds
+the University of Toronto. Today, it's a special  treat since we have the legendary Leonard Susskind  
+1:20
+1 minute, 20 seconds
+in rare, candid form, revealing his unconfined  thoughts for the first time. We should certainly  
+1:28
+1 minute, 28 seconds
+be on the lookout for ideas which are not the  consensus. We should be watching for them and  
+1:38
+1 minute, 38 seconds
+not immediately dismiss them. We also talk about  what it means that the universe is a hologram,   why quantum entanglement is equivalent to  wormholes, why supersymmetry is absent in our  
+1:48
+1 minute, 48 seconds
+universe, why we lack a quantum description of de  Sitter space, and why young physicists are afraid,  
+1:54
+1 minute, 54 seconds
+even discouraged, to tackle these fundamental  problems. Professor Leonard Susskind, welcome  
+2:01
+2 minutes, 1 second
+to the Theories of Everything podcast. It's  been years since I've wanted to speak with you,  
+2:07
+2 minutes, 7 seconds
+and I'm glad to be able to get this opportunity.  Leonard Susskind Glad to be here. What are you  
+2:12
+2 minutes, 12 seconds
+most excited about in physics today? Leonard  Susskind That's a very hard question. I'm  
+2:20
+2 minutes, 20 seconds
+excited about a different thing almost every day.  Ask me an easier question. Okay, how about today,  
+2:26
+2 minutes, 26 seconds
+in particular? You said that you have some  deadlines, so why don't you talk about what you're   working on? Leonard Susskind Well, I've been  working on, for some period of time, trying to  
+2:36
+2 minutes, 36 seconds
+understand the quantum mechanics of cosmological  descriptions of the universe. Technically,  
+2:45
+2 minutes, 45 seconds
+it's called de Sitter space, and we live in  a space-time that there's some evidence, more  
+2:54
+2 minutes, 54 seconds
+than some evidence, a lot of evidence, that it's  tending towards something called de Sitter space.  
+3:00
+3 minutes
+What is de Sitter space? It's an exponentially  expanding space, driven by what is called dark  
+3:08
+3 minutes, 8 seconds
+energy, and we don't understand the quantum  mechanics of those kind of space-times. So I've  
+3:20
+3 minutes, 20 seconds
+been thinking about that on and off, on and off,  for 30 years, but in a focused way for the last  
+3:30
+3 minutes, 30 seconds
+five years. Aaron Powell So what are some of the  problems with de Sitter space in string theory,  
+Chapter 2: The De Sitter Space Crisis
+3:36
+3 minutes, 36 seconds
+because it's primarily anti-de Sitter space?  Leonard Susskind That's correct. Well, it begins  
+3:43
+3 minutes, 43 seconds
+with the so-called holographic principle, that  the world can be described by a theory that lives,  
+3:53
+3 minutes, 53 seconds
+so to speak, on the boundary of the space-time.  That's the holographic principle. In this room,  
+3:59
+3 minutes, 59 seconds
+I'm sitting in a room now, the room is filled with  stuff. The description of that stuff, ordinarily,  
+4:06
+4 minutes, 6 seconds
+the ordinary description of that stuff is that  you have quantum fields in the room, you have  
+4:12
+4 minutes, 12 seconds
+particles in the room, you describe them in an  ordinary way. In quantum gravity, we know now  
+4:21
+4 minutes, 21 seconds
+that the correct, precise description is in terms  of a theory that lives on the walls of the room,  
+4:29
+4 minutes, 29 seconds
+and that's a little bit unusual, a little strange.  It's called the holographic principle. It's widely  
+4:34
+4 minutes, 34 seconds
+accepted, while it was the 't Hooft and myself  who put it forward a long time ago, this is a  
+4:41
+4 minutes, 41 seconds
+widely accepted principle now, that there are  enough degrees of freedom just on the boundary  
+4:48
+4 minutes, 48 seconds
+of the space to describe everything in that region  of space. Anti-de Sitter space is a space that has  
+4:57
+4 minutes, 57 seconds
+a boundary, and that boundary is very, very  important to the description. It's where this  
+5:02
+5 minutes, 2 seconds
+holographic description takes place. We don't  live in anti-de Sitter space. Nothing like it.  
+5:09
+5 minutes, 9 seconds
+We live in something called de Sitter space. Now,  you might get the feeling that de Sitter space and  
+5:14
+5 minutes, 14 seconds
+anti-de Sitter space are almost the exact opposite  of each other. Yeah, more or less. That's correct.  
+5:22
+5 minutes, 22 seconds
+So, we live in the wrong kind of world to be  described by theories of anti-de Sitter space.  
+5:30
+5 minutes, 30 seconds
+We have to start over again. We have to start  building theories that don't have boundaries,  
+5:36
+5 minutes, 36 seconds
+because de Sitter space does not have a boundary.  Anti-de Sitter space does. We have to start over  
+Chapter 3: Young Physicists' Fear and the De Sitter Problem
+5:45
+5 minutes, 45 seconds
+again, and there's not a lot of people thinking  about it. Now, if our universe is de Sitter, why  
+5:53
+5 minutes, 53 seconds
+is it that not plenty of people are thinking  about it? Beats me. I don't know. One of the  
+6:00
+6 minutes
+technical reasons in de Sitter space-time, the  boundary is time-like and at future infinity,  
+6:06
+6 minutes, 6 seconds
+and so holography is more difficult to formulate,  whereas in anti-de Sitter space-time, the boundary  
+6:13
+6 minutes, 13 seconds
+is space-like at spatial infinity. In anti-de  Sitter space, the boundary is the boundary of  
+6:21
+6 minutes, 21 seconds
+space. There is no boundary to space in de Sitter  space. What you're probably thinking of is that  
+6:29
+6 minutes, 29 seconds
+there's a kind of boundary to time, but that's  not the kind of boundary that the holographic  
+6:35
+6 minutes, 35 seconds
+principle envisions. So we need to start over.  If you were an astronomer and you look out at  
+6:46
+6 minutes, 46 seconds
+the world, you would, to the furthest distances  possible, you would discover that there is a kind  
+6:57
+6 minutes, 57 seconds
+of boundary. It's the horizon of your space.  The horizon is not the kind of boundary that  
+7:07
+7 minutes, 7 seconds
+anti-de Sitter space has. So you're asking me to  explain some very technical things, but let me  
+7:16
+7 minutes, 16 seconds
+just say that the world we live in is not the kind  of world that the mathematics that we understand,  
+Chapter 4: The Supersymmetry Problem
+7:23
+7 minutes, 23 seconds
+the mathematics of anti-de Sitter space is about.  So we need to start over again where the boundary  
+7:31
+7 minutes, 31 seconds
+of space is a horizon, not a boundary in the same  sense. But you're asking me questions which are,  
+7:40
+7 minutes, 40 seconds
+I think, just too hard for me to explain. So would  there be a DS-CFT correspondence? No. Or only in  
+7:48
+7 minutes, 48 seconds
+extremely special cases? No, in no case. In the  sense of the usual holographic principle where  
+7:56
+7 minutes, 56 seconds
+the boundary is a boundary of space, it most  certainly is not a conformal field theory. CFT  
+8:06
+8 minutes, 6 seconds
+means conformal field theory, and that's exactly  the wrong thing for de Sitter space. It's exactly  
+8:12
+8 minutes, 12 seconds
+the right thing for anti-de Sitter space, and we  don't know what the right thing is for de Sitter  
+8:18
+8 minutes, 18 seconds
+space. So I've been experimenting around for  a number of years with a simple model trying  
+8:26
+8 minutes, 26 seconds
+to argue that it describes some kind of Sitter  space. I'm not sure my colleagues agree with me,  
+8:34
+8 minutes, 34 seconds
+but the bottom line is we know very, very little  about it. So that raises a question that you  
+8:40
+8 minutes, 40 seconds
+asked. Why isn't everybody thinking about it?  Beats me. I don't know. You'll have to ask them.  
+8:48
+8 minutes, 48 seconds
+When I ask young people, they say it's too hard.  And I say, well, come on, it's virgin territory.  
+9:00
+9 minutes
+Anything that you manage to say about it will  be new. Thinking about old things is very hard  
+9:09
+9 minutes, 9 seconds
+because almost everything has been said by  somebody in the past. This is open territory.   Just get into it. And they say, no, they're  scared. They're scared they might not get a  
+9:20
+9 minutes, 20 seconds
+job. They might not be able to make any progress.  It's too hard. Yeah, they might be right. Maybe  
+9:29
+9 minutes, 29 seconds
+they will get a job, but it's not the criteria for  whether you should work on something in science.  
+9:35
+9 minutes, 35 seconds
+You should work on it because you're curious.  You should work on it because it's relevant to  
+9:40
+9 minutes, 40 seconds
+the real world. And not, in my view, be afraid of  it because you might not get a job. So speaking  
+9:54
+9 minutes, 54 seconds
+of passion or curiosity, string theory's been  a passion of yours for decades. How has your  
+10:01
+10 minutes, 1 second
+passion evolved? Since 1969. How has my passion  evolved? That's a psychological question, and I'm  
+10:11
+10 minutes, 11 seconds
+not a psychologist. Ask me a physics question.  How about this? How about I quote you from a  
+10:17
+10 minutes, 17 seconds
+podcast with Krauss? He said, describing string  theory, look, string theory's supersymmetric.  
+Chapter 5: Starting Over in Physics (Beyond Supersymmetry)
+10:24
+10 minutes, 24 seconds
+It fails when you don't make it supersymmetric.  It has exactly zero cosmological constant, has a  
+10:30
+10 minutes, 30 seconds
+slew of features that are different from the real  world, and that you can tell Krauss with absolute  
+10:36
+10 minutes, 36 seconds
+certainty that string theory with a capital S is  not the theory of what you'd call the real world.  
+10:43
+10 minutes, 43 seconds
+And I think he said, I can tell you this with 100%  certainty, you being Krauss. There's a precise,  
+10:54
+10 minutes, 54 seconds
+very precise mathematical structure called  string theory. It's so precise mathematically  
+11:01
+11 minutes, 1 second
+that mathematicians have won Fields Medals for  contributions to it. Field Medals. It's a very,  
+11:11
+11 minutes, 11 seconds
+very precise mathematical structure. It exists,  it's well-defined, but it has some features  
+11:18
+11 minutes, 18 seconds
+which the real world doesn't. As you said,  supersymmetry, whatever supersymmetry is, special   mathematical features that make it solvable  and make it possible to calculate things in it.  
+11:30
+11 minutes, 30 seconds
+And we know for certain that the world that we  live in does not have those special features. I  
+11:38
+11 minutes, 38 seconds
+call the very precise theory string theory with a  capital S. Now, can string theory be expanded into  
+11:48
+11 minutes, 48 seconds
+new territory which is not so very supersymmetric?  We don't know. We don't have a generalization of  
+11:58
+11 minutes, 58 seconds
+string theory which is not supersymmetric. People  talk about it all the time. They talk about  
+12:04
+12 minutes, 4 seconds
+breaking supersymmetry, blah, blah, blah, but  there is no real theory of that. Maybe it exists.  
+12:11
+12 minutes, 11 seconds
+Maybe there exists a slightly expanded version  of string theory which is a little more general,  
+12:16
+12 minutes, 16 seconds
+which is not supersymmetric, but we don't  have that. So I can tell you with certain,  
+12:22
+12 minutes, 22 seconds
+string theory with a capital S, the precise  mathematical structure, which as I said,  
+12:27
+12 minutes, 27 seconds
+mathematicians win prizes for. No, incidentally,  no physicist has ever won a big prize for string  
+12:35
+12 minutes, 35 seconds
+theory. I can tell you with absolute certainty  that it is not the real world that we live in.  
+12:45
+12 minutes, 45 seconds
+So what do we make out of that? I don't know. We  need to expand the theory. We need to generalize  
+12:51
+12 minutes, 51 seconds
+it a little bit. And in fact, I can say a  little more, that no known version of it,  
+12:58
+12 minutes, 58 seconds
+no precise known version of it, exists in de  Sitter space. We live in de Sitter space. So  
+Chapter 6: A Founder's Critique of String Theory
+13:05
+13 minutes, 5 seconds
+we have a lot of work to do, and it takes not only  great brilliance and great smartness and so forth,  
+13:15
+13 minutes, 15 seconds
+it takes some courage to move into areas which are  so unknown that who knows, we might spend decades  
+13:24
+13 minutes, 24 seconds
+trying to unravel it, but that's where we have  to go. I wish I could tell you, I see the way,  
+13:31
+13 minutes, 31 seconds
+look, I'm 84 years old. I'm not the one who's  gonna do this. It's gonna be young people who   will do it. And at the moment, I actually don't  know any young people who will work at this.  
+13:43
+13 minutes, 43 seconds
+Who are working on a generalization of string  theory? Yeah, a generalization of string theory,  
+13:47
+13 minutes, 47 seconds
+which is not dependent. On these very special  features, usually called supersymmetry,  
+13:54
+13 minutes, 54 seconds
+but they're just very special mathematical  features that make the theory simple and  
+14:01
+14 minutes, 1 second
+easy to solve. Again, we don't live in that world,  and I actually don't know anybody who is working,  
+14:09
+14 minutes, 9 seconds
+striving to try to expand the theory into either  de Sitter space, which is not supersymmetric,  
+14:17
+14 minutes, 17 seconds
+or just more generally into an expanded version  of the theory. Older people worked on it in the  
+14:28
+14 minutes, 28 seconds
+past. They worked on something called spontaneous  breaking of supersymmetry. Don't worry about what   it means. It just means the theory wouldn't be  supersymmetric, and they failed. Now, that's  
+14:38
+14 minutes, 38 seconds
+not a criticism of them. I worked on it, and I  failed. That's not a criticism of anybody, but  
+14:46
+14 minutes, 46 seconds
+it's a fact that there is no precise theory which  is not supersymmetric. That is intolerable, in a  
+14:55
+14 minutes, 55 seconds
+sense. It can't stay that way. We have to describe  our world. That's our purpose, and as I said,  
+15:03
+15 minutes, 3 seconds
+I don't know anybody who's actually working on  that. If you were to send out a message to all the  
+15:09
+15 minutes, 9 seconds
+world's theoretical physicists, anybody working on  a generalization of string theory, you'd probably  
+15:16
+15 minutes, 16 seconds
+find some yeses, probably mostly among older  people, and somehow we have to change this.  
+15:30
+15 minutes, 30 seconds
+The difficulty here comes from the elusive  question of what defines string theory. This  
+15:36
+15 minutes, 36 seconds
+question was infamously posed by researchers at  String 2023, and there was no uniform answer.  
+15:43
+15 minutes, 43 seconds
+Susskind's response frames string theory  as any theory of quantum gravity. However,   critics argue that quantum gravity is just  one single approach to a theory that combines  
+15:53
+15 minutes, 53 seconds
+quantum mechanics with gravity. Furthermore,  string theory is merely an example of a quantum  
+15:59
+15 minutes, 59 seconds
+gravity theory, not the example. There's  loop quantum gravity, there's causal sets,   for instance. At what point does redefining a  theory by changing the capitalization from big  
+16:09
+16 minutes, 9 seconds
+S to little s become an example of wanting to  have one's cake and eat it too? In other words,  
+16:16
+16 minutes, 16 seconds
+to claim success despite what even people in the  field themselves call a failure. For more on this,  
+16:23
+16 minutes, 23 seconds
+see the talk by Edward Frenkel. Critics liken  this to if string theory as a field said, hey,  
+16:28
+16 minutes, 28 seconds
+my flying car prototype didn't work, but I'm  not a flying car manufacturer with a capital F,  
+16:34
+16 minutes, 34 seconds
+I'm a successful flying car manufacturer with  a lowercase F, because success to me now means  
+16:40
+16 minutes, 40 seconds
+any movement from point A to B, where bumps on the  road momentarily lift you. And I can achieve that  
+16:46
+16 minutes, 46 seconds
+even by calling you an Uber. Oh, and by the way,  I've changed my definitions while along the way,  
+16:51
+16 minutes, 51 seconds
+systematically destroying the careers of anyone  working on actual flying vehicles. And somehow  
+Chapter 7: Susskind on Alternative Theories
+17:00
+17 minutes
+we have to change this. Now, this is huge news,  at least to myself, because you're one of the  
+17:09
+17 minutes, 9 seconds
+founders of string theory. And string theory  is one of the, if not the most dominant by far,  
+17:14
+17 minutes, 14 seconds
+actually, in theoretical physics, for fundamental  physics. And for one of the founders, the fathers  
+17:21
+17 minutes, 21 seconds
+to come out. Before you go ahead, before you  go ahead, let me tell you what the good news  
+17:26
+17 minutes, 26 seconds
+about string theory is. It's a mathematical theory  which contains both general relativity and quantum  
+17:35
+17 minutes, 35 seconds
+mechanics. In that sense, it's an existence proof  that quantum mechanics and gravity can coexist  
+17:45
+17 minutes, 45 seconds
+with each other. For many years, people thought  that quantum mechanics and gravity were at each  
+17:51
+17 minutes, 51 seconds
+other's throats, they couldn't be reconciled. We  know, on the basis of string theory in particular,  
+17:58
+17 minutes, 58 seconds
+let's call it anti-de Sitter space string theory,  we know with certainty now that quantum mechanics  
+18:05
+18 minutes, 5 seconds
+and gravity can coexist. Capital S string theory  combines the two in a very beautiful way. We know,  
+18:14
+18 minutes, 14 seconds
+for example, with certainty, because of this  supersymmetric theory, that black holes respect  
+18:22
+18 minutes, 22 seconds
+quantum mechanics. It was thought by Hawking for  many years that quantum mechanics and black holes  
+18:29
+18 minutes, 29 seconds
+couldn't be reconciled, standard principles  of quantum mechanics. We know that's false,  
+18:37
+18 minutes, 37 seconds
+and in that sense, we have an existence proof for  the consistency of quantum mechanics and gravity.  
+18:45
+18 minutes, 45 seconds
+That's no small thing, that's a big thing. And  that's mainly what string theory up till now has  
+18:54
+18 minutes, 54 seconds
+done for us. Apart from the, there's another thing  that's done for us. Another form string theory  
+19:03
+19 minutes, 3 seconds
+has described hadron physics. Hadron physics means  protons, neutrons, and mesons. But it's a separate  
+19:11
+19 minutes, 11 seconds
+issue. String theory is a very fundamental theory,  has done this one spectacular thing, it's given  
+19:20
+19 minutes, 20 seconds
+us an existence theorem that quantum mechanics  and gravity can exist together. And as I said,  
+19:27
+19 minutes, 27 seconds
+that's no small thing. It's a major development  in physics over the last 20, 25 years, maybe  
+19:34
+19 minutes, 34 seconds
+more. And so string theory in that sense is not  a failure, but by no means is it a failure. It's  
+19:43
+19 minutes, 43 seconds
+a spectacular achievement. But it does not yet  describe the real world. It has to be expanded,  
+19:52
+19 minutes, 52 seconds
+it has to be generalized, and we don't know how.  What other approaches exist that reconcile general  
+19:59
+19 minutes, 59 seconds
+relativity with the standard model? Well, the  standard model, sorry, this is not the question  
+20:07
+20 minutes, 7 seconds
+of reconcile, reconciling general relativity  with the standard model. You mean the standard  
+20:14
+20 minutes, 14 seconds
+model of particle physics or cosmology? Right,  particle physics. There is none. There are none.  
+20:22
+20 minutes, 22 seconds
+There simply are none. If there was one, we'd be  working on it. That's the problem. String theory  
+20:29
+20 minutes, 29 seconds
+in some way looks a little bit like the standard  model. It has fermions, particles, like it can  
+20:35
+20 minutes, 35 seconds
+have with the appropriate version of it. It can  have electrons, it can have photons, maybe it can  
+20:43
+20 minutes, 43 seconds
+even have quarks. But always, the supersymmetry  gets in the way of comparing it with the real  
+Chapter 8: The Landscape Problem
+20:50
+20 minutes, 50 seconds
+world. So in many ways, it does look like the real  world, some versions of it, but in many ways, it  
+20:59
+20 minutes, 59 seconds
+doesn't look like the real world. So we'd like to  find something that has the good features without  
+21:04
+21 minutes, 4 seconds
+the bad features. Still a work in progress. We  can't do that yet. And is there anything else?  
+21:11
+21 minutes, 11 seconds
+Not to my knowledge, not to my knowledge. What  about Latham Boyle and Garrett Lisi or Peter Woit  
+21:19
+21 minutes, 19 seconds
+or Eric Weinstein or Julian Barbour or Stephen  Wolfram? They all have their own theories of  
+21:25
+21 minutes, 25 seconds
+everything. Okay, I will ask you, what do you  think of them? Well, I can tell you what each  
+21:31
+21 minutes, 31 seconds
+of their theories are. No, we don't have the time  for that, obviously. I would love to know, but I  
+21:40
+21 minutes, 40 seconds
+know that Stephen Wolfram is a great advocate of,  there are little checkerboards, or what do we call  
+21:47
+21 minutes, 47 seconds
+them? Cellular automata, at least before,  and now it's been generalized from graphs   to hypergraphs. Okay. That certainly doesn't  contain either gravity or quantum mechanics,  
+21:59
+21 minutes, 59 seconds
+so it's a failure. Well, Eric Weinstein's is that  general relativity itself contains the ingredients  
+22:07
+22 minutes, 7 seconds
+of Pati-Salam along with the three generations  and cosmological constant, which I could explain   to you at another point. I don't know who  Eric Weinstein is. I don't know his theory,  
+22:17
+22 minutes, 17 seconds
+so I can't comment. Do you know Julian Barbour  or Latham Boyle? Julian Barbour is the fellow who  
+22:26
+22 minutes, 26 seconds
+doesn't believe in time. Yes, that's correct,  that's correct, yeah. I believe in time. So,  
+22:35
+22 minutes, 35 seconds
+I think what he says is trivial, that the  whole world, what does he call it? The block  
+22:40
+22 minutes, 40 seconds
+universe? I believe it's shape dynamics. Oh,  then I don't know. Okay, here's something else  
+22:47
+22 minutes, 47 seconds
+you said that was super interesting. SU5 may at  some level be correct, and I believe you said,  
+22:54
+22 minutes, 54 seconds
+you then corrected yourself and said, or  something that has SU5 as a subgroup. Yeah. So,   can you explain why you believe at some level  that's correct? Because many people hear that  
+23:03
+23 minutes, 3 seconds
+who are physicists, many people who are, and you  can be technical, and they hear that, they think,   oh, grand unified theory, that's been disproven,  proton decay. So, in your mind, when you hear SU5,  
+23:14
+23 minutes, 14 seconds
+what are you thinking of? When Glashow and  Georgi put forward the SU5 theory, there was a  
+23:25
+23 minutes, 25 seconds
+spectacular way in which the ordinary particles,  electrons, quarks, only ordinary particles, fit  
+23:35
+23 minutes, 35 seconds
+into SU5 multiples. And it seems to me that's no  accident. The way that the neutrinos, electrons,  
+23:50
+23 minutes, 50 seconds
+protons, the standard model fit into the SU5 in a  very nice way, I feel is not an accident. Maybe it  
+24:05
+24 minutes, 5 seconds
+is an accident, but I feel it's not an accident.  Now, their original SU5 theory was too simple,  
+24:11
+24 minutes, 11 seconds
+for sure. It was certainly too simple. People have  generalized it, O10, O16, all kinds of things,  
+24:20
+24 minutes, 20 seconds
+but all of those things contain SU5. And the  particles fit into the SU5 multiplets the way  
+24:28
+24 minutes, 28 seconds
+that, in these other more extended theories,  the particles still fit into the SU5 group,  
+24:36
+24 minutes, 36 seconds
+in pretty much the way that Glashow and Georgi  said. So, I feel it's not an accident. I could be  
+24:45
+24 minutes, 45 seconds
+wrong, but the statement that baryon decay doesn't  happen, I think that's premature. It's always kind  
+24:56
+24 minutes, 56 seconds
+of the case that people try to make their theories  so that in the very next experiment, whatever it  
+25:05
+25 minutes, 5 seconds
+is they're looking for, it's always, not always,  many times, people will tailor their theories so  
+25:16
+25 minutes, 16 seconds
+that the next round of experiments will discover  what they're looking for. That was true of  
+25:24
+25 minutes, 24 seconds
+supersymmetry. We know that supersymmetry is not  an exact symmetry of the world. So, for years,  
+25:30
+25 minutes, 30 seconds
+people made these theories in which an approximate  supersymmetry would be discovered at the very,  
+25:36
+25 minutes, 36 seconds
+very next accelerator experiment, with no good  reason. No good reason. It's just they wanted it  
+25:42
+25 minutes, 42 seconds
+to be true. They wanted to discover it. I think  the same is largely true with proton decay. In  
+25:53
+25 minutes, 53 seconds
+fact, let's put it this way. Over the last, how  long has it been that proton decay ideas have been  
+25:59
+25 minutes, 59 seconds
+around? For almost 50 years, something like that.  Experimentally, the upper bound and lower bound,  
+26:11
+26 minutes, 11 seconds
+the lower bound and the lifetime of the proton  has gone from about 10 to the 32 years to all  
+26:19
+26 minutes, 19 seconds
+of 10 to the 34 years, or 10 to the 33 and a  half years. There hasn't been a huge change  
+26:29
+26 minutes, 29 seconds
+in the constraints from the time of the early  Georgi-Glashow theory. So, I think it's quite  
+26:40
+26 minutes, 40 seconds
+premature. If the proton decay occurred at 10  to the 35, there were a lifetime of 10 to the  
+26:45
+26 minutes, 45 seconds
+35 years, 10 to the 35 seconds, seconds, years,  whatever. We wouldn't know. We wouldn't know. So,  
+26:57
+26 minutes, 57 seconds
+I think there's plenty of room in these theories  for the proton to be stable at the current  
+27:03
+27 minutes, 3 seconds
+experimental limits and still be unstable the way  SU-5 needs it to be. But I'm guessing, I don't,  
+27:15
+27 minutes, 15 seconds
+I think people have just given up on that subject  because they don't see ways of experimentally  
+27:23
+27 minutes, 23 seconds
+confirming it. Other than just wait. You know, the  proton decay is an interesting thing. The lifetime  
+27:32
+27 minutes, 32 seconds
+of a proton is known to be longer than about  10 to the 33 years, I guess. Okay. That's a,  
+27:43
+27 minutes, 43 seconds
+how then can you ever detect the proton to decay?  You take a proton and you sit there and watch it  
+27:48
+27 minutes, 48 seconds
+for 10 to the 32 years, 33 years? No. What you  do instead is you take 10 to the 32 protons,  
+Chapter 9: Inflation Theory Attacked
+27:56
+27 minutes, 56 seconds
+33 protons, and you wait for one to decay out of  all the huge number. It's an incredible thing that  
+28:07
+28 minutes, 7 seconds
+that experiment can be done. Just think about it  for a minute. How many protons is 10 to the 32,  
+28:14
+28 minutes, 14 seconds
+a huge number, and you sit there waiting for one  to decay, and it's kind of a spectacular thing  
+28:21
+28 minutes, 21 seconds
+that's really at the edge of technology. And if  the proton was a little more stable than that,  
+28:29
+28 minutes, 29 seconds
+if the, instead of 10 to the 33 years, it was  10 to the 35 years, we would have no chance of  
+28:35
+28 minutes, 35 seconds
+discovering it for another, I don't know, 50  years. So I think it's premature to say that  
+28:43
+28 minutes, 43 seconds
+proton decay has ruled out SU-5. I think  that's premature. But you know, it really  
+28:50
+28 minutes, 50 seconds
+doesn't matter what I think. We just have to  sit and wait. Can you talk about the landscape?  
+28:58
+28 minutes, 58 seconds
+Yeah, that's, again, yeah. String theory is a  peculiar theory in which the constant, in which  
+29:09
+29 minutes, 9 seconds
+the behavior of spacetime and so forth is not an  input. It's an output of some equations, and those  
+29:16
+29 minutes, 16 seconds
+equations have many, many solutions. The meaning  of that is that there are many possibilities  
+29:23
+29 minutes, 23 seconds
+within string theory for the coupling constants,  for the masses, even for the particle spectrum  
+29:30
+29 minutes, 30 seconds
+itself, for the cosmological constant, for all  the parameters of the theory. It's not a single  
+29:39
+29 minutes, 39 seconds
+theory of the universe in which the parameters  all are necessarily fixed by the equations, not  
+29:46
+29 minutes, 46 seconds
+at all. Instead, it's a theory that has many, many  solutions to its equations, and those solutions,  
+29:54
+29 minutes, 54 seconds
+each one of which has a particle spectrum, it has  a collection of coupling constants, and so forth.  
+30:07
+30 minutes, 7 seconds
+Again, I'm speaking about the precise version of a  theory, string theory with a capital S. If we ever  
+30:15
+30 minutes, 15 seconds
+learn a theory which is an expanded version,  it's very likely that that expanded version  
+30:22
+30 minutes, 22 seconds
+will have even more possibilities. How many  possibilities? 10 to the, people always quote  
+30:29
+30 minutes, 29 seconds
+10 to the 500 different possibilities. It's much  more than that. And looking for the right version  
+30:38
+30 minutes, 38 seconds
+of the theory is very much looking for a needle  in a haystack. That collection of theories, that  
+30:46
+30 minutes, 46 seconds
+collection of solutions of the theory is called  the landscape. It's called the landscape by me,  
+30:54
+30 minutes, 54 seconds
+and it's just the collection of all possible  solutions of string theory, of the equations,  
+31:00
+31 minutes
+all the possible values of coupling constants,  all possible values of the cosmological constant,  
+31:05
+31 minutes, 5 seconds
+and it's a huge, huge number, huge landscape.  How we find a way around it, even if we ignore  
+31:15
+31 minutes, 15 seconds
+the question of supersymmetry, even if we ignored  that particular issue, it's just too many to sort  
+31:24
+31 minutes, 24 seconds
+through. What we do about it, I don't know. We've  really reached some very, very difficult things  
+31:31
+31 minutes, 31 seconds
+in the physics of fundamental interactions and  so forth. Experiments have gotten progressively  
+31:38
+31 minutes, 38 seconds
+harder. If you go back to the early parts of the  20th century, how long did it take to do a quantum  
+31:46
+31 minutes, 46 seconds
+mechanics experiment? A year, something like  that, maybe even faster. Now an experiment can  
+31:57
+31 minutes, 57 seconds
+easily take a whole scientific lifetime.  You have to build a bigger accelerator,  
+32:03
+32 minutes, 3 seconds
+you have to build bigger detectors, you have  to get the money to do it, and so forth and  
+32:08
+32 minutes, 8 seconds
+so on. So experiments from the beginning to the  end can be 40 years or more, entire scientific  
+32:19
+32 minutes, 19 seconds
+lifetimes. And so we've run into the problem of  the difficulty of experiment. We've also come,  
+32:27
+32 minutes, 27 seconds
+if this picture of string theory, has this  wildly proliferating landscape of possibilities,  
+32:36
+32 minutes, 36 seconds
+if that's correct, if that's correct, then we've  run into the obstacle of just too many things to  
+32:43
+32 minutes, 43 seconds
+sort. So things are hard. For that reason, many  of my colleagues, myself included, said, let's  
+32:51
+32 minutes, 51 seconds
+put that on the back burner. Let's simply focus on  the consistency of quantum mechanics and gravity.  
+32:58
+32 minutes, 58 seconds
+We know gravity exists, there's no question about  that, and we have to be able to put it into our  
+33:05
+33 minutes, 5 seconds
+quantum theories. We have to be able to make it  mesh with our quantum theories. And so most of  
+33:12
+33 minutes, 12 seconds
+the work that people like myself, people that  I interact with on a daily basis, is about the  
+33:20
+33 minutes, 20 seconds
+connection between quantum mechanics and gravity.  And theoretical constructions, theoretical models  
+33:30
+33 minutes, 30 seconds
+that contain both gravity and quantum mechanics.  If they contain gravity, they will contain black  
+33:35
+33 minutes, 35 seconds
+holes. Hopefully we'll be able to answer some  of the paradoxes about that black hole. But  
+33:44
+33 minutes, 44 seconds
+obviously that's not completely satisfactory. We  do want to have a theory which describes the real  
+33:50
+33 minutes, 50 seconds
+world of electrons, photons, neutrons, and we're  far from that. I think we're very far from that.  
+33:58
+33 minutes, 58 seconds
+So is there a reason to believe that with any  of the possible solutions to the string theory  
+34:04
+34 minutes, 4 seconds
+landscape that there should be an associated  universe to it? So I'll give you an example.   With Einstein's equations, there are a variety  of solutions. You can even have a neutron star  
+34:14
+34 minutes, 14 seconds
+with a hollow center, technically. It's not like  we think there must be a universe that corresponds  
+34:20
+34 minutes, 20 seconds
+to every solution of Einstein's equations. If the  universe is big enough, maybe so. Maybe if the  
+34:26
+34 minutes, 26 seconds
+universe is really big enough, then no matter how  unlikely something is, it will occur somewhere.  
+34:39
+34 minutes, 39 seconds
+If the probability of something is 10 to the minus  100, but the universe is big enough to have 10 to  
+34:45
+34 minutes, 45 seconds
+the 200 regions of space, then you have more than  enough to somewhere find your hollow neutron star.  
+34:57
+34 minutes, 57 seconds
+You understand the point that just because there's  the laws of physics that allow for something,  
+35:02
+35 minutes, 2 seconds
+it doesn't necessarily mean that existence has to  follow that possibility. I qualify my statement,  
+35:11
+35 minutes, 11 seconds
+if the universe is big enough. If it's  big enough and it has, if its equations,  
+35:18
+35 minutes, 18 seconds
+first of all, do its equations allow variety to  exist? Do the equations allow a region over here  
+35:27
+35 minutes, 27 seconds
+and a region over here to be different from  each other? Which the equations of cosmology,  
+35:35
+35 minutes, 35 seconds
+inflation, eternal inflation, do allow that  the universe can have patches with different  
+35:42
+35 minutes, 42 seconds
+behaviors. And if the universe is big enough,  then just on ordinary probability grounds,  
+35:51
+35 minutes, 51 seconds
+some place will have whatever it is you're looking  for. You're not used to thinking of things which  
+35:59
+35 minutes, 59 seconds
+are that big. So big that essentially anything  can happen somewhere. You're not used to that.  
+36:10
+36 minutes, 10 seconds
+But that's what it would take to make this  landscape theory and all that kind of stuff  
+36:16
+36 minutes, 16 seconds
+make sense. The universe just doesn't need to  be very big. To our knowledge, the universe  
+36:23
+36 minutes, 23 seconds
+is exponentially expanding. It may have been  exponentially expanding way, way into the past.  
+36:31
+36 minutes, 31 seconds
+If it was exponentially expanding deep into the  past, it will be exponentially big. And what is  
+36:37
+36 minutes, 37 seconds
+exponentially big? It means very, very much bigger  than the region we can see. We're used to thinking  
+36:42
+36 minutes, 42 seconds
+of the universe as being about 20 billion light  years big. But that's just the part we can see.  
+36:50
+36 minutes, 50 seconds
+That's the part that we can see without running  into a horizon. If the universe is old enough and  
+36:56
+36 minutes, 56 seconds
+exponentially expanded for a long enough time in  the past, it could be vastly, vastly bigger than  
+37:02
+37 minutes, 2 seconds
+that. Well, what I mean is that Einstein's field  equations allow for the Schwarzschild solution,  
+37:09
+37 minutes, 9 seconds
+so static black hole. That static black hole  is eternal, it's isolated, it doesn't decay,  
+37:14
+37 minutes, 14 seconds
+it doesn't even form. It's always been there  and it will always be there. So that can't be  
+37:20
+37 minutes, 20 seconds
+a solution of the universe no matter how large  the universe is spatially. In other words, GR  
+37:27
+37 minutes, 27 seconds
+is about the whole universe itself. And that any  particular solution, sure, you could say it's true  
+37:33
+37 minutes, 33 seconds
+in an isolated case. But if you take a solution  seriously, it's about all of space-time. Yes,  
+37:39
+37 minutes, 39 seconds
+Einstein's equations by themselves would say that  a black hole will just sit there forever and ever  
+37:46
+37 minutes, 46 seconds
+in otherwise empty space. Hawking told us no.  Yes, Einstein's equations are wrong about that.  
+37:53
+37 minutes, 53 seconds
+The black hole will evaporate. But I'm not  sure that's relevant to our discussion here.  
+37:59
+37 minutes, 59 seconds
+Einstein's equations predict that a black hole is  eternal. Quantum mechanics predicts that a black  
+38:05
+38 minutes, 5 seconds
+hole will evaporate. Which one is right? Almost  everybody I know thinks that the quantum mechanics  
+38:11
+38 minutes, 11 seconds
+answer is right. But that's beside the point.  We're not talking about black holes here. We're  
+38:15
+38 minutes, 15 seconds
+talking about what a physicist would call vacuum  solutions. Vacuum solutions mean essentially empty  
+38:26
+38 minutes, 26 seconds
+space. When I say there's lots of solutions, I  don't mean that the solution is describing black  
+38:30
+38 minutes, 30 seconds
+holes. I mean that a solution is describing empty  space. And what are those solutions about? They're  
+38:37
+38 minutes, 37 seconds
+not about the presence of black holes. They're  about the values of the coupling constants,  
+38:43
+38 minutes, 43 seconds
+about the values of the masses, about the  spectrum of elementary particles. So each  
+38:51
+38 minutes, 51 seconds
+solution has a different collection of elementary  particles. Some may have electrons which are 2,000  
+39:00
+39 minutes
+times lighter than the proton. Somewhere else in  the space of solutions, you might have electrons  
+39:06
+39 minutes, 6 seconds
+which are 2,000 times heavier than the proton and  the charge. That doesn't describe our world. But  
+39:13
+39 minutes, 13 seconds
+nevertheless, there may be many, many solutions  like that. Some of the solutions may have large  
+39:21
+39 minutes, 21 seconds
+cosmological constants and not coexist with what  we know. And some small fraction of them may have  
+39:28
+39 minutes, 28 seconds
+very, very small cosmological constants. We're not  talking about the presence of black holes. We're  
+39:34
+39 minutes, 34 seconds
+talking about what empty space is like, what the  rules of quantum field theory will look like. And  
+39:45
+39 minutes, 45 seconds
+as I said, there's a huge variety of those things.  Now, your question is a good one. Do we have any  
+39:54
+39 minutes, 54 seconds
+reason to believe that these different solutions  will materialize and manifest themselves in our  
+40:03
+40 minutes, 3 seconds
+large universe? Is the universe big enough  so that statistically all of these different  
+40:09
+40 minutes, 9 seconds
+properties will exist someplace in some region of  space? Inflation is a theory which tells us that  
+40:19
+40 minutes, 19 seconds
+the universe is maybe exponentially and maybe even  exponential, exponential, maybe even exponential,  
+40:28
+40 minutes, 28 seconds
+exponential, exponential times bigger than  the region we can see. So we have no idea  
+40:35
+40 minutes, 35 seconds
+what's out there beyond the region we can see.  It could be a bit of this, some place, that,  
+40:43
+40 minutes, 43 seconds
+some place else. And that's what the equations  tell us. The equations tell us that if you wait  
+40:53
+40 minutes, 53 seconds
+long enough and the universe gets sufficiently  big, it will be filled like a patchwork  
+40:57
+40 minutes, 57 seconds
+quilt with regions of different properties. Some  with small cosmological constants, some with big  
+41:04
+41 minutes, 4 seconds
+cosmological constants. And there'll just be a  lot of stuff out there. JS So about inflation,  
+41:15
+41 minutes, 15 seconds
+Penrose and Steinhardt, they believe that  inflation doesn't solve the fine-tuning problem.  
+41:21
+41 minutes, 21 seconds
+So Penrose, I believe, says that it just pushes  the problem back about extremely specific initial  
+41:27
+41 minutes, 27 seconds
+conditions. What arguments against inflation do  you find to be the most credible or the ones that  
+41:37
+41 minutes, 37 seconds
+are the most challenging to you? No, I don't. I  think it's still possible that inflation could  
+41:44
+41 minutes, 44 seconds
+be wrong. But there's so much good confirmation,  observational confirmation for it, that it seems  
+41:54
+41 minutes, 54 seconds
+to me very unlikely that it's wrong. Look, there  are still people who believe in the flat Earth,  
+42:01
+42 minutes, 1 second
+for God's sakes. There's people who believe  all kinds of weird stuff. Don't think about  
+42:11
+42 minutes, 11 seconds
+individuals. Think about the consensus of  the largest fraction of physicists working  
+42:17
+42 minutes, 17 seconds
+on these things, and you'll probably be right. The  overall consensus of the field tends to be right.  
+Chapter 10: Appealing to Consensus in Physics
+42:28
+42 minutes, 28 seconds
+Peculiar individuals, no matter how famous  they are, no matter how brilliant they are,  
+42:33
+42 minutes, 33 seconds
+if they're off that consensus, and they've  been off that consensus for a long time,  
+42:38
+42 minutes, 38 seconds
+they're probably wrong. That doesn't mean  for sure that they're wrong. Don't look for  
+42:46
+42 minutes, 46 seconds
+the weirdos. Look for what the consensus of the  majority of well-respected, highly accomplished  
+42:58
+42 minutes, 58 seconds
+physicists believe. And you'll probably be right.  There's no guarantee of it. There are very few  
+43:08
+43 minutes, 8 seconds
+cases where the consensus has gone wrong for a  long period of time, just where some offbeat idea  
+43:20
+43 minutes, 20 seconds
+of some particular individual suddenly changes  everything. I'm not saying it doesn't happen,  
+43:28
+43 minutes, 28 seconds
+but rarely. Penrose, what can I say? He believes  all kinds of things that I wouldn't subscribe to.  
+43:39
+43 minutes, 39 seconds
+But more than that, things that the consensus  wouldn't subscribe to. Steinhardt, I don't know  
+43:49
+43 minutes, 49 seconds
+what drives him. He seems to have a problem  with inflation. I don't know why. Go to the  
+43:56
+43 minutes, 56 seconds
+observational cosmologists who actually measure  these things. I think almost all of them will tell  
+44:02
+44 minutes, 2 seconds
+you that there's strong evidence for inflation.  Experimental evidence for it. Observational  
+44:10
+44 minutes, 10 seconds
+evidence. In the form of fluctuation spectrum, the  spectrum that's necessary to describe evolution of  
+44:18
+44 minutes, 18 seconds
+structure and so forth. Highly successful theory.  As I said, the consensus is that it's correct, and  
+44:32
+44 minutes, 32 seconds
+they're probably right. Professor, we can't make  an appeal to consensus. No, we can't. Firstly,  
+44:41
+44 minutes, 41 seconds
+that's a logical fallacy. I know you know that. I  don't think much science could be done, let alone  
+44:46
+44 minutes, 46 seconds
+physics could be done, if we were going to make  such appeals. Sure, we can make probabilistic  
+44:53
+44 minutes, 53 seconds
+arguments, but your own unconventional views  would have been squashed from the starting line if  
+45:01
+45 minutes, 1 second
+people pointed out that they're probably incorrect  as an argument against them. And by the way,  
+45:06
+45 minutes, 6 seconds
+Penrose isn't just an offbeat no-one. This  consensus that you mentioned in theoretical  
+45:13
+45 minutes, 13 seconds
+physics, forget about experimental physics,  though that's a great point in experimental   physics. In the theoretical end, we've already  agreed that it's primarily string theorists,  
+45:23
+45 minutes, 23 seconds
+which means you're going to get a biased set  as a response for anything that has to do with   consensus in theoretical physics. The proportion  of people who believe in inflation from string  
+45:34
+45 minutes, 34 seconds
+theory versus those who don't, there's a disparity  there. Even if it's the case that, okay, yes,  
+Chapter 11: The Falsifiability Question
+45:42
+45 minutes, 42 seconds
+string theory is not predicated on inflation, nor  vice versa. Yeah, I would say most of the string  
+45:47
+45 minutes, 47 seconds
+theorists I know. Not completely. Not completely.  I think Kumar and Vafa sits on the fence about  
+45:54
+45 minutes, 54 seconds
+it. Gross also believes that inflation, or at  least the multiverse that comes from inflation,  
+46:01
+46 minutes, 1 second
+is of a different sort of not experimentally  accessible or unfalsifiable hypothesis, because  
+46:09
+46 minutes, 9 seconds
+it's an in-principle unfalsifiable hypothesis,  unlike atoms of the past. In principle,  
+46:16
+46 minutes, 16 seconds
+you could verify atoms with enough precision,  but David Gross says that he doesn't like the  
+46:21
+46 minutes, 21 seconds
+multiverse. 400 B.C., when the atomic theory was  first put forward, that was exactly the complaint  
+46:30
+46 minutes, 30 seconds
+against it. This is unverifiable. They're too  small. We'll never be able to see them. When  
+46:40
+46 minutes, 40 seconds
+quark theory came out, everybody said, quarks  are confined. We'll never be able to see them.  
+46:47
+46 minutes, 47 seconds
+They're unverifiable. What's unverifiable at one  time becomes verifiable when technology improves  
+46:56
+46 minutes, 56 seconds
+to a point where it can be seen. Will we be able  to do the kind of ultra-precise experiments that  
+47:04
+47 minutes, 4 seconds
+might be able to detect some things about eternal  inflation? Maybe. An example, the flatness or the  
+47:16
+47 minutes, 16 seconds
+non-flatness of space. Not space-time, but  space. The current theories of landscapes  
+47:27
+47 minutes, 27 seconds
+and Coleman-De Luccia instantons, whatever,  the picture of this landscape filling up with  
+47:36
+47 minutes, 36 seconds
+lots of stuff, has a prediction. It predicts  that space is negatively curved, as opposed to  
+47:41
+47 minutes, 41 seconds
+positively curved. At the present time, I think  to about 1%, we know that space is flat. It's  
+47:48
+47 minutes, 48 seconds
+kind of like saying the earth is flat, because if  we look only at a small region within a couple of  
+47:54
+47 minutes, 54 seconds
+miles of where we are, it'll look very flat. But  if we look out further, in particular, if we look  
+48:01
+48 minutes, 1 second
+out past the horizon, you know what Christopher  Columbus was supposed to have looked at. He looked  
+48:07
+48 minutes, 7 seconds
+out at the sea and for the horizon, look out a  little past that, if he could. Maybe just get  
+48:15
+48 minutes, 15 seconds
+high up on a ladder and see a little further.  He would discover that the earth was round,  
+48:22
+48 minutes, 22 seconds
+positively curved. The same thing here, if we can  do better experiments, we may discover that space  
+48:29
+48 minutes, 29 seconds
+is curved. Not locally, but globally. If the space  came out to be positively curved, that would be a  
+Chapter 12: Limits of the Planck Scale
+48:40
+48 minutes, 40 seconds
+direct refutation of, let's call it this landscape  theory, or this eternal inflation theory. If it  
+48:48
+48 minutes, 48 seconds
+comes out to be negatively curved, it will not  prove that these theories are right, but it will  
+48:53
+48 minutes, 53 seconds
+prove, but it will be consistent with that. So to  say that they're unverifiable is just wrong. We  
+49:01
+49 minutes, 1 second
+just haven't been able to do the high precision  experiments to measure the curvature yet. And  
+49:10
+49 minutes, 10 seconds
+another possibility is there, these different  worlds with different values of the constants,  
+49:16
+49 minutes, 16 seconds
+they can actually collide with each other. One  possibility is that hidden in the details of the  
+49:26
+49 minutes, 26 seconds
+CMB, the Cosmic Microwave Background, we might  see little patches which look like collisions  
+49:34
+49 minutes, 34 seconds
+with other regions. These are something that in  principle might be detectable. So to say that  
+49:44
+49 minutes, 44 seconds
+it's unverifiable, but you know, something can  be unverifiable within the current technology  
+49:53
+49 minutes, 53 seconds
+and still be true. In fact, it's even possible  that it could be unverifiable to all technology  
+50:00
+50 minutes
+that we're ever likely to be able to produce, and  still be true. Exactly. Yeah, so in which case  
+50:08
+50 minutes, 8 seconds
+we'll be left only with mathematical consistency,  theoretical consistency, conceptual consistency,  
+50:17
+50 minutes, 17 seconds
+and that is how we'll have to evaluate these  theories in the end. Yeah, Nima Arkani-Hamed says,   okay, if you're trying to examine the Planck  length, then you're going to put so much energy  
+50:27
+50 minutes, 27 seconds
+into it that you're going to then create  a black hole, and you're going to start to   create more and more of that black hole as you  put more energy into it. So short lengths become  
+50:34
+50 minutes, 34 seconds
+long lengths. It wasn't Nima Arkani-Hamed who said  that. I was a tough man in myself. Nima is quoting  
+50:42
+50 minutes, 42 seconds
+me. Okay, great. Okay, so you said this. So this  is not an argument, though, against the existence  
+50:48
+50 minutes, 48 seconds
+of something at the Planck length. It's against  an argument of us probing it, correct? Or no? I'm  
+50:55
+50 minutes, 55 seconds
+riffing off of what you just said. If something is  really absolutely, in principle, unprovable, you  
+51:04
+51 minutes, 4 seconds
+might begin to wonder whether it means anything.  Whether your theories which are calculating things  
+51:12
+51 minutes, 12 seconds
+in some region which is fundamentally unprovable,  whether they mean anything. An example would be  
+51:18
+51 minutes, 18 seconds
+the uncertainty principle. You could say the  uncertainty principle is a limitation on, well,  
+51:27
+51 minutes, 27 seconds
+the same kind of thing. You could say it's a  limitation on what we can probe, but it doesn't   seem to be a limitation of the devices that  we have. It seems to be, in principle, that  
+51:37
+51 minutes, 37 seconds
+we can't. I think the same is likely to be true  here. That likely to be a fundamental limitation.  
+51:50
+51 minutes, 50 seconds
+So fundamental, not just that you don't have the  technology to do it, but no possible technology  
+51:57
+51 minutes, 57 seconds
+can see things. You're asking whether you can  see things smaller than the Planck length. I'm  
+52:03
+52 minutes, 3 seconds
+just asking whether or not something at the  Planck length exists, is independent of the  
+52:09
+52 minutes, 9 seconds
+probing of it. Planck length, yes. But smaller  than the Planck length, I suspect, no. I mean,  
+52:16
+52 minutes, 16 seconds
+how do you probe small distances? You probe small  distances with high energy. The higher the energy  
+52:24
+52 minutes, 24 seconds
+in 20th century physics, the higher the energy,  the smaller the distances you probe. As you said,  
+52:34
+52 minutes, 34 seconds
+that as you try to probe even smaller and smaller  distances, the energies necessary in a collision  
+52:41
+52 minutes, 41 seconds
+become so large that black holes form. And not  just black holes form, the higher the energy,  
+52:48
+52 minutes, 48 seconds
+the bigger the black holes. So you come to a  fundamental limitation on how small you can  
+52:55
+52 minutes, 55 seconds
+detect things. But it's not just a technological  limitation, it's a very fundamental limitation.  
+53:04
+53 minutes, 4 seconds
+And I would say 21st century physics, at least  among the people that subscribe to these ideas,  
+53:15
+53 minutes, 15 seconds
+is that as you try to probe smaller and smaller  with higher and higher energies, you will come to  
+53:23
+53 minutes, 23 seconds
+a point, the Planck length, which is where, which  is sort of a minimum length you can see. And then,  
+53:30
+53 minutes, 30 seconds
+as you go even higher in energy and higher in  energy, you will be probing again with bigger  
+53:34
+53 minutes, 34 seconds
+lengths. But different properties of the  bigger lengths than you probed before. So,  
+53:43
+53 minutes, 43 seconds
+yeah, what Mima says, I think, is a standard, by  now, the standard picture of what can be probed.  
+Chapter 13: Understanding Quantum Mechanics
+53:55
+53 minutes, 55 seconds
+Not just what can be probed, but that the limits  of probing really define or should be built into  
+54:04
+54 minutes, 4 seconds
+the theory. If you really have a fundamental  limit on what can be probed, you might say,  
+54:10
+54 minutes, 10 seconds
+my theory should not produce answers for things  which are totally unprovable. But, you know,  
+54:17
+54 minutes, 17 seconds
+that's a prejudice, it may be wrong. Well,  wouldn't any theory have limitations on what  
+54:24
+54 minutes, 24 seconds
+it can't ask questions about, just by definition?  Like, if you can't ask a question about it within  
+54:30
+54 minutes, 30 seconds
+the framework of the theory, then it can't answer  it, no? And maybe it shouldn't happen, and maybe  
+54:36
+54 minutes, 36 seconds
+the theory should be reformulated so that it  doesn't have answers for those questions which,  
+54:44
+54 minutes, 44 seconds
+in some sense, are meaningless. You know, the  same issue happened with quantum mechanics. People  
+54:49
+54 minutes, 49 seconds
+tried and tried and tried to build theories in  which, at some fundamental level, the uncertainty  
+54:55
+54 minutes, 55 seconds
+principle wasn't correct. That you could beat the  uncertainty principle, even just conceptually,  
+55:02
+55 minutes, 2 seconds
+if not in an experiment. Ultimately, that's not  the way things played out. The way things played  
+55:08
+55 minutes, 8 seconds
+out is that we believe that quantum mechanics not  only does not have answers to these questions that  
+55:17
+55 minutes, 17 seconds
+violate the uncertainty principle, but that  quantum mechanics is constructed in such a  
+55:24
+55 minutes, 24 seconds
+way that those things don't mean anything, those  things don't have real meaning. The position and  
+55:32
+55 minutes, 32 seconds
+the velocity of a particle at the same time. So,  one view is, well, the position and the velocity  
+55:39
+55 minutes, 39 seconds
+both exist at the same time, but we can't measure  them. The other view is that quantum mechanics  
+55:44
+55 minutes, 44 seconds
+just doesn't allow you to even think of the  position and the velocity at the same time.  
+55:51
+55 minutes, 51 seconds
+I think this latter view of quantum mechanics is  the accepted view of quantum mechanics now. So,  
+56:00
+56 minutes
+it remains to be seen, but I think the same thing  will be true of probing distances on smaller  
+56:06
+56 minutes, 6 seconds
+scales in a Planck wave. That's my feeling. But,  you know, I'm an old man, and the younger people  
+56:13
+56 minutes, 13 seconds
+will decide these things probably long after I'm  dead. What is it that you look for in a student?  
+56:22
+56 minutes, 22 seconds
+Oh, me, personally? Yeah, yeah. What is it that  you look for? Somebody that I can interact with  
+56:28
+56 minutes, 28 seconds
+in a more or less equal way. Somebody that is not  totally dependent on me for what they're doing  
+56:39
+56 minutes, 39 seconds
+and who can interact with me and interact with me  in pretty much the same way as a colleague would  
+56:49
+56 minutes, 49 seconds
+interact with me. And somebody that I don't have  to be afraid of walking on eggs, that I can tell  
+56:57
+56 minutes, 57 seconds
+them, no, you're wrong, without having them freak  out and go home. And somebody who, even more so,  
+57:08
+57 minutes, 8 seconds
+somebody who can tell me I'm wrong. That's  very, oh, look, anybody could tell me I'm wrong,  
+57:15
+57 minutes, 15 seconds
+but somebody who can tell me that I'm wrong with  good reason and not be afraid to say so. Somebody  
+57:22
+57 minutes, 22 seconds
+who has their own thoughts, somebody who's  not dependent on me to give them a problem  
+57:29
+57 minutes, 29 seconds
+and who can interact with me on a more or less  equal footing. That's what I look for. Yeah,  
+57:38
+57 minutes, 38 seconds
+they do have important and interesting things to  say. I remember I had one student a long time ago  
+57:45
+57 minutes, 45 seconds
+who would come to me and ask me a question and  then I would say, go away. He'd come to me and   tell me something, I'd say, go away. But after  a while, I began to realize that his questions  
+57:56
+57 minutes, 56 seconds
+were not only good questions, but I didn't know  the answers. And the guy, he sometimes knew more  
+58:02
+58 minutes, 2 seconds
+answers than I did. He, it happened to be a he in  this particular case, happened also with a she.  
+58:09
+58 minutes, 9 seconds
+And I said, wait a minute, maybe this person is  the kind of person I can interact with. And so I'm  
+58:17
+58 minutes, 17 seconds
+not an easy person for a student to deal with,  by the way. Why? Why? Because I demand of them  
+58:26
+58 minutes, 26 seconds
+that they do something that most students can't  do. That's interact with me on an equal basis,  
+58:32
+58 minutes, 32 seconds
+tell me I'm wrong when I'm wrong, not be afraid  of being told they're wrong, and not have to walk  
+58:41
+58 minutes, 41 seconds
+on eggs with them. Many people think you have to  be very careful with students, not to, not to,  
+58:56
+58 minutes, 56 seconds
+I just deal with them as though they were  colleagues. From the get-go, not over time. It go,  
+59:01
+59 minutes, 1 second
+from the get-go. So, I recall you said that when  you were growing up, when you were a graduate  
+59:10
+59 minutes, 10 seconds
+student, you would be irreverent. You would look  at your professors like, these people don't know   what they're talking about. Sure, you had respect  for them. No, just let me finish, you'll see where  
+59:21
+59 minutes, 21 seconds
+this is going. So it's something like this.  And that now students come to you and ask you,   what are the problems I should be working on? And  now these are not the sorts of students that you  
+59:29
+59 minutes, 29 seconds
+want to interact with, like you mentioned. But  I recall you saying this. Yes, I don't mind if a  
+59:35
+59 minutes, 35 seconds
+student came to me and said, you know, what should  I be working on? What's important? No, that's  
+59:42
+59 minutes, 42 seconds
+perfectly fair game. I don't want a student who  is dependent on me to tell them what's important.  
+59:50
+59 minutes, 50 seconds
+I don't want dependency of the kind that, here's  a problem, go home and do it. And when you finish  
+1:00:01
+1 hour, 1 second
+with it, come back and tell me what the solution  is. That's not my style. My style is to interact  
+1:00:08
+1 hour, 8 seconds
+with the students that I have as equals. Now,  a perfectly good equal can come to me and say,  
+1:00:19
+1 hour, 19 seconds
+Hilary, what do you think the important problems  are? And I might say to them, oh, Fred, I don't  
+1:00:25
+1 hour, 25 seconds
+have a friend named Fred, but Fred, what do you  think the important problems are when we get into  
+1:00:30
+1 hour, 30 seconds
+a discussion? That's fine. So no, I don't mind  somebody coming to me and asking me what I think  
+1:00:36
+1 hour, 36 seconds
+is important. What I do mind is them being totally  dependent, not mine, but that's what I don't deal  
+1:00:42
+1 hour, 42 seconds
+with well. Now, it's a limitation of mine. It's a  limitation of mine that I can't deal with students  
+1:00:49
+1 hour, 49 seconds
+that are too dependent on me intellectually. I  don't know what to tell them. A student comes to  
+1:00:58
+1 hour, 58 seconds
+me and said, give me a problem. I say, if I had  a problem, I would solve it. And if I solved it,  
+1:01:02
+1 hour, 1 minute, 2 seconds
+I would publish it. But let's talk about what  the problems are and let's see if together we can  
+1:01:14
+1 hour, 1 minute, 14 seconds
+solve some of them. I guess that's the bottom.  I want to be able to deal with people and say,  
+1:01:22
+1 hour, 1 minute, 22 seconds
+let's talk about what we think is important.  I'll tell you what I think is important. You   tell me what you think is important and together  we'll solve some of these problems. In physics,  
+1:01:34
+1 hour, 1 minute, 34 seconds
+there's a push for quantum information in the  past 10 years or so. Right. And from that,  
+1:01:40
+1 hour, 1 minute, 40 seconds
+EPR equals ER came about and complexity equals  volume. Yes. Can you explain those? Is one a  
+1:01:48
+1 hour, 1 minute, 48 seconds
+generalization of the other? Oh boy. Yes, I can  explain them. It would take about three hours.  
+1:01:56
+1 hour, 1 minute, 56 seconds
+I'm not going to try. No. ER equals EPR is a very  interesting development. It originated the two,  
+1:02:13
+1 hour, 2 minutes, 13 seconds
+two. Papers of Einstein, both in the year 1935,  which had nothing apparent to do with each other.  
+1:02:23
+1 hour, 2 minutes, 23 seconds
+One of them being solutions of Einstein's field  equations, which had wormholes connecting in  
+1:02:31
+1 hour, 2 minutes, 31 seconds
+modern language, wormholes connecting two distant  black holes. Einstein, I don't know if he thought  
+1:02:39
+1 hour, 2 minutes, 39 seconds
+about it that way, but today we would say the  Einstein Rosen bridge is a solution of general  
+1:02:47
+1 hour, 2 minutes, 47 seconds
+relativity with two black holes connected  by a, what we sometimes call the wormhole.  
+1:02:56
+1 hour, 2 minutes, 56 seconds
+That was the same year, exactly the same year was  Einstein's paper with also Rosen and Podolsky,  
+1:03:06
+1 hour, 3 minutes, 6 seconds
+where they, I think first put forward the ideas  of entanglement, quantum entanglement. He said  
+1:03:15
+1 hour, 3 minutes, 15 seconds
+nothing to do with each other. As far as  Einstein knew, I suspect, I do not think   he saw somehow deeply that they were connected  with each other. I think it was accidental that  
+1:03:25
+1 hour, 3 minutes, 25 seconds
+they both occurred the same year. But what we now  know is that when two black holes are entangled,  
+1:03:32
+1 hour, 3 minutes, 32 seconds
+entangled, quantum mechanically entangled,  they will contain an Einstein Rosen bridge  
+Chapter 14: Black Holes and Complexity
+1:03:38
+1 hour, 3 minutes, 38 seconds
+or a wormhole between them. They're wormholes  and entanglement are the same thing. So that was,  
+1:03:46
+1 hour, 3 minutes, 46 seconds
+I think, a very dramatic development in the  last more than 10 years. That was, yeah,  
+1:03:56
+1 hour, 3 minutes, 56 seconds
+11 years ago, something like that.  The holographic principle was a very  
+1:04:03
+1 hour, 4 minutes, 3 seconds
+powerful principle about quantum information and  gravity. What else did you ask? Yes. Complexity,  
+1:04:16
+1 hour, 4 minutes, 16 seconds
+volume. Yeah. Things come to thermal equilibrium,  isolated systems, particles in a box,  
+1:04:26
+1 hour, 4 minutes, 26 seconds
+sealed off, a sealed off box, or just systems  otherwise isolated from other systems, they  
+1:04:34
+1 hour, 4 minutes, 34 seconds
+come to thermal equilibrium in time. And the time  for things to come to thermal equilibrium is very  
+1:04:42
+1 hour, 4 minutes, 42 seconds
+rapid. It doesn't take long. Long on what scale,  don't worry about it, but you'll see things come  
+1:04:50
+1 hour, 4 minutes, 50 seconds
+to thermal equilibrium pretty quickly. Now a black  hole is a system which is in thermal equilibrium.  
+1:04:58
+1 hour, 4 minutes, 58 seconds
+And if you think about how long it takes from the  time that black hole is first created, when its  
+1:05:05
+1 hour, 5 minutes, 5 seconds
+horizon is first created, how long does it come  to thermal equilibrium? Very fast. And from the  
+1:05:13
+1 hour, 5 minutes, 13 seconds
+general relativity point of view, it's just that  the area of the horizon very quickly settles down,  
+1:05:20
+1 hour, 5 minutes, 20 seconds
+starts out very small area, starts out a tiny  little area and expands and then stops expanding.  
+1:05:27
+1 hour, 5 minutes, 27 seconds
+And that's what it comes to thermal equilibrium.  That if you take the case of a solar mass black  
+1:05:35
+1 hour, 5 minutes, 35 seconds
+hole, a solar mass black hole would come to  thermal equilibrium in less than a millisecond.  
+1:05:45
+1 hour, 5 minutes, 45 seconds
+If you did something to the black hole, which  kicked it way out of thermal equilibrium, they   would come back to thermal equilibrium in some  ways between a micro and a millisecond. So very  
+1:05:56
+1 hour, 5 minutes, 56 seconds
+fast things come to thermal equilibrium. On the  other hand, if you look at Einstein's equations  
+1:06:02
+1 hour, 6 minutes, 2 seconds
+and you ask now how the area of the horizon grows,  that's one feature. But you ask how the volume of  
+1:06:10
+1 hour, 6 minutes, 10 seconds
+the interior of the black hole grows. It grows for  an exponentially long time, a huge amount of time.  
+1:06:18
+1 hour, 6 minutes, 18 seconds
+So the question was, what is it that's growing in  the interior of the black hole? What information  
+1:06:27
+1 hour, 6 minutes, 27 seconds
+theoretic quantity, what quantity is growing? In  the case of the area of the black hole that comes  
+1:06:33
+1 hour, 6 minutes, 33 seconds
+to thermal equilibrium quickly, it was the entropy  of the black hole. Something else continues to  
+1:06:40
+1 hour, 6 minutes, 40 seconds
+grow for a very long time. We've known that just  from Einstein's field equations. What is that  
+1:06:46
+1 hour, 6 minutes, 46 seconds
+thing? The only known thing that continues to grow  long after a thing comes to thermal equilibrium is  
+1:06:55
+1 hour, 6 minutes, 55 seconds
+what's called complexity, quantum computational  complexity. And that takes a huge amount of time,  
+1:07:04
+1 hour, 7 minutes, 4 seconds
+exponentially long for it to settle down. So  I guess I put forward the idea that this long,  
+1:07:14
+1 hour, 7 minutes, 14 seconds
+long time growth of the interior of the black  hole, which can't be seen from the outside, that  
+1:07:20
+1 hour, 7 minutes, 20 seconds
+long, long time growth was the growth of quantum  computational complexity. Quantum computational  
+1:07:29
+1 hour, 7 minutes, 29 seconds
+complexity is a very, very subtle quantity. It's  a quantity that quantum computer scientists know  
+1:07:35
+1 hour, 7 minutes, 35 seconds
+about. It was a property that I don't think  except for one or two people that I knew had  
+1:07:44
+1 hour, 7 minutes, 44 seconds
+ever even thought about or even heard about. I can  tell you in a minute what complexity means, but  
+1:07:56
+1 hour, 7 minutes, 56 seconds
+this was not part of a theoretical physicist's  tools. So when I put it forward, it very quickly  
+1:08:12
+1 hour, 8 minutes, 12 seconds
+caught on. It was not one of these things where  it took a long time for people to realize that   it might be right. And it caught on, and  people learned what complexity is. Now,  
+1:08:22
+1 hour, 8 minutes, 22 seconds
+every single person that's interested in quantum  mechanics and gravity has become probably more  
+1:08:29
+1 hour, 8 minutes, 29 seconds
+expert than I am on what quantum complexity means.  So I'll tell you what complexity means. It comes  
+1:08:40
+1 hour, 8 minutes, 40 seconds
+out of computer science. It's a question of how  long it takes for a system to achieve whatever  
+1:08:57
+1 hour, 8 minutes, 57 seconds
+state you're interested in, some target state.  You would like it to get into some state, starting  
+1:09:02
+1 hour, 9 minutes, 2 seconds
+with some simple state, by simple operations.  Simple operations mean operations. Things that  
+1:09:12
+1 hour, 9 minutes, 12 seconds
+only involve individual small number of degrees  of freedom. If we were talking about a quantum  
+1:09:18
+1 hour, 9 minutes, 18 seconds
+computer, we would be talking about operations  which only involve a small number of qubits at a  
+1:09:24
+1 hour, 9 minutes, 24 seconds
+time. It could be just pairs of qubits. Gates,  the word is a gate. A gate is an operation  
+1:09:30
+1 hour, 9 minutes, 30 seconds
+which takes place on a small number of degrees of  freedom. How many gates does it take to achieve a  
+1:09:36
+1 hour, 9 minutes, 36 seconds
+certain state? The minimum number of gates that  you can use to achieve a certain state. That  
+1:09:43
+1 hour, 9 minutes, 43 seconds
+minimum number is called the complexity of the  state. Now, complexity can continue to increase  
+1:09:51
+1 hour, 9 minutes, 51 seconds
+in quantum mechanics for a very, very long time,  exponentially long time. And in classical physics,  
+1:09:59
+1 hour, 9 minutes, 59 seconds
+it's not true. In classical physics, complexity  saturates about the same time as thermal  
+1:10:04
+1 hour, 10 minutes, 4 seconds
+equilibrium saturates. It comes about. In quantum  mechanics, this was something Feynman realized.  
+1:10:12
+1 hour, 10 minutes, 12 seconds
+It was his explanation about why quantum mechanics  is so hard, because there are just so many states  
+1:10:18
+1 hour, 10 minutes, 18 seconds
+to wade through. Quantum complexity can be  vastly larger than what can be achieved in a  
+1:10:32
+1 hour, 10 minutes, 32 seconds
+reasonable amount of time. So the only thing that  I could think of that this growing interior of  
+1:10:40
+1 hour, 10 minutes, 40 seconds
+the black hole could be connected to was quantum  complexity. And I made some arguments. I gave some  
+1:10:46
+1 hour, 10 minutes, 46 seconds
+examples. I tested it out in various properties  of complexity versus properties of black holes,  
+1:10:53
+1 hour, 10 minutes, 53 seconds
+and they matched. This was a surprise to most  black hole physicists. They'd never heard of  
+1:10:59
+1 hour, 10 minutes, 59 seconds
+complexity for the most part. I think the only  people that I know that even knew what complexity  
+1:11:08
+1 hour, 11 minutes, 8 seconds
+meant were my colleague Hayden, Patrick Hayden,  who is actually a computer scientist in addition  
+1:11:17
+1 hour, 11 minutes, 17 seconds
+to being a physicist, and one of my students,  Harlow, Dan Harlow. They knew what complexity  
+1:11:26
+1 hour, 11 minutes, 26 seconds
+was. And in fact, to some extent, they even taught  me what complexity was. To my knowledge, those are  
+1:11:32
+1 hour, 11 minutes, 32 seconds
+the only two physicists that I have ever heard of  who knew what complexity was. Now everybody knows  
+1:11:39
+1 hour, 11 minutes, 39 seconds
+what it is. So yes, it does appear that the growth  of the interior of black holes is the growth of  
+1:11:48
+1 hour, 11 minutes, 48 seconds
+computational complexity. The state of the black  holes, it's more and more complex for a long, long  
+1:11:57
+1 hour, 11 minutes, 57 seconds
+period, much longer than it takes for it to come  to thermal equilibrium. And that was a surprise.  
+1:12:04
+1 hour, 12 minutes, 4 seconds
+Anyway, I think without a blackboard and without  some technical discussion, I think I've told  
+1:12:12
+1 hour, 12 minutes, 12 seconds
+you what I can tell you about complexity and ER  equals EPR. You mentioned 't Hooft. You mentioned  
+1:12:19
+1 hour, 12 minutes, 19 seconds
+entropy. So there are two questions I have and  you can choose to answer both or just one of them.  
+1:12:25
+1 hour, 12 minutes, 25 seconds
+I believe it was Wheeler. Oh no, I believe it  was von Neumann who said, no one understands   entropy. Do you still think that's true?  So that's one question about entropy you  
+1:12:35
+1 hour, 12 minutes, 35 seconds
+could tackle if you like. I don't know. Did von  Neumann say that? He said that if you don't know  
+1:12:42
+1 hour, 12 minutes, 42 seconds
+what you're talking about, you can call whatever  you're talking about some adjective than entropy,  
+1:12:47
+1 hour, 12 minutes, 47 seconds
+like von Neumann entropy or Shannon entropy,  because no one knows what entropy is anyhow. Yeah.  
+1:12:55
+1 hour, 12 minutes, 55 seconds
+So there's that. And then there's also, well, how  about, what do you make of that? Do you feel like  
+1:13:01
+1 hour, 13 minutes, 1 second
+that's overrated? Entropy is understood? Yeah,  I think, look, nothing in physics tends to be  
+1:13:10
+1 hour, 13 minutes, 10 seconds
+ultimately understood. We always have developing  understandings of almost everything. So to say  
+1:13:17
+1 hour, 13 minutes, 17 seconds
+that something is understood, if you mean by  that a final, complete understanding that will  
+1:13:23
+1 hour, 13 minutes, 23 seconds
+never change, I think almost nothing in physics  is like that. But if you mean there's a working  
+1:13:35
+1 hour, 13 minutes, 35 seconds
+consensus on how to use it, forget the word  understanding for a minute, how to use it,  
+1:13:40
+1 hour, 13 minutes, 40 seconds
+how to make predictions with it, how to use it,  I think there's consensus about what entropy is.  
+1:13:49
+1 hour, 13 minutes, 49 seconds
+What could be more complicated about- Yes,  I thought he understood. You're telling me   something now that you're telling me that von  Neumann didn't think he understood it. Well,  
+1:13:56
+1 hour, 13 minutes, 56 seconds
+I'm surprised that he understood it. I think I  understand it. But will it change? Will there  
+1:14:03
+1 hour, 14 minutes, 3 seconds
+be an evolution of our ideas of entropy? I think  probably yes. The definition of entropy has to do  
+1:14:09
+1 hour, 14 minutes, 9 seconds
+with counting microstates. However, there are  other ways of viewing what entropy is. How do  
+1:14:15
+1 hour, 14 minutes, 15 seconds
+you view what entropy is? It's one way of thinking  about it. The other way I like to think about it  
+1:14:20
+1 hour, 14 minutes, 20 seconds
+is it's hidden information. That information about  a system, detailed information about a system,  
+1:14:31
+1 hour, 14 minutes, 31 seconds
+which is for one reason or another hidden from  you. Now, why would it be hidden? In the case  
+1:14:41
+1 hour, 14 minutes, 41 seconds
+of a gas of particles, what is the total amount of  information that you need to be able to describe?  
+1:14:48
+1 hour, 14 minutes, 48 seconds
+I'm talking about classical particles now. What do  you need to know about all of those particles to  
+1:14:55
+1 hour, 14 minutes, 55 seconds
+be able to predict their future? You need to know  the position and the velocity of every particle.  
+1:15:03
+1 hour, 15 minutes, 3 seconds
+That's obviously not feasible. Why? Because there  are just too many particles and they're too small.  
+1:15:09
+1 hour, 15 minutes, 9 seconds
+Too many and too small. So that information is  hidden from you. It's hidden from you just by the  
+1:15:17
+1 hour, 15 minutes, 17 seconds
+fact that there are so many of them and they're so  small and no feasible experiment can determine the  
+1:15:26
+1 hour, 15 minutes, 26 seconds
+position and velocity of every particle. So all  of that information is hidden. It could be hidden  
+1:15:32
+1 hour, 15 minutes, 32 seconds
+for other reasons. It could be in some other room  where you don't even know where it is. But hidden  
+1:15:38
+1 hour, 15 minutes, 38 seconds
+information is what's called entropy. That's one  view of entropy. The other is that it's counting  
+1:15:46
+1 hour, 15 minutes, 46 seconds
+microstates. Now, it's sort of the same thing.  The microstates mean, well, what is a microstate?  
+1:15:54
+1 hour, 15 minutes, 54 seconds
+Microstate, in the case that I described, is  the position and velocity of every particle.  
+1:16:01
+1 hour, 16 minutes, 1 second
+You count the number of microstates that you can't  distinguish because there are too many particles,  
+1:16:10
+1 hour, 16 minutes, 10 seconds
+too small. You take all of those microstates,  which you cannot distinguish from one another, and  
+1:16:20
+1 hour, 16 minutes, 20 seconds
+take the logarithm of that number, and that's the  entropy. So ultimately, it's hidden information  
+1:16:26
+1 hour, 16 minutes, 26 seconds
+that you don't have the capacity to distinguish  one using another. As I said, another reason  
+1:16:32
+1 hour, 16 minutes, 32 seconds
+you might not be able to distinguish it is because  they're hidden behind the horizon of a black hole,  
+1:16:38
+1 hour, 16 minutes, 38 seconds
+all of this information. So microstates is one  view of it. Hidden information is another view  
+1:16:47
+1 hour, 16 minutes, 47 seconds
+of it, but they're really the same. Right. What  do you suspect the missing piece is to quantum  
+1:16:52
+1 hour, 16 minutes, 52 seconds
+gravity that your colleagues think differently  than you about? What do you suspect is... I don't  
+1:16:58
+1 hour, 16 minutes, 58 seconds
+know that we think terribly differently. That's  a very good question. I don't really think I have  
+1:17:08
+1 hour, 17 minutes, 8 seconds
+a clear answer, but at the present time, I'm  very, very dissatisfied with our dependence,  
+1:17:15
+1 hour, 17 minutes, 15 seconds
+our complete dependence on anti-de Sitter space  for understanding. That's where we understand  
+1:17:23
+1 hour, 17 minutes, 23 seconds
+the most, anti-de Sitter space, this kind of  space that has a boundary where we have a very  
+1:17:30
+1 hour, 17 minutes, 30 seconds
+precise set of notions, and we simply have no  corresponding understanding of the real world,  
+1:17:38
+1 hour, 17 minutes, 38 seconds
+which means de Sitter space. So I don't  know exactly. I'm not even... Yeah,  
+1:17:44
+1 hour, 17 minutes, 44 seconds
+I think there are certainly big things missing,  but this is one big thing that's missing,  
+1:17:49
+1 hour, 17 minutes, 49 seconds
+which I think we can focus on. What is missing?  I don't know. I think if I knew what was missing,  
+1:18:00
+1 hour, 18 minutes
+I would work on it. It's not clear what's missing,  but that's at least one which is definitely  
+1:18:10
+1 hour, 18 minutes, 10 seconds
+missing. It could also be there's something that  you suspect the probability may be low, and even   if it was correct, it would be too difficult for  you to pursue currently. So that could be another  
+1:18:20
+1 hour, 18 minutes, 20 seconds
+reason you don't want to tackle it. Absolutely.  Another similar question is what's missing out  
+1:18:26
+1 hour, 18 minutes, 26 seconds
+of our understanding of quantum mechanics? Just  why? Almost everybody that I've ever known that  
+1:18:35
+1 hour, 18 minutes, 35 seconds
+I thought thought deeply. I tell you, we know  how to use quantum mechanics, but the basic  
+1:18:44
+1 hour, 18 minutes, 44 seconds
+meaning of quantum mechanics is not understood at  all. I would subscribe to that. I know my friend  
+1:18:55
+1 hour, 18 minutes, 55 seconds
+Feynman believed that he knew how to use quantum  mechanics, but he didn't understand. In fact,  
+1:19:01
+1 hour, 19 minutes, 1 second
+what he said was quantum mechanics is so  confusing that I can't even tell if there's  
+1:19:06
+1 hour, 19 minutes, 6 seconds
+a problem about the foundations of quantum  mechanics. Certainly Einstein, of course,  
+1:19:15
+1 hour, 19 minutes, 15 seconds
+had problems with quantum mechanics, and pretty  much everybody I know will tell you that the  
+1:19:21
+1 hour, 19 minutes, 21 seconds
+foundations of quantum mechanics, ultimate meaning  is really not understood. There's all these crazy  
+1:19:29
+1 hour, 19 minutes, 29 seconds
+theories like many worlds theories and other  things that don't make a lot of sense to me,  
+1:19:35
+1 hour, 19 minutes, 35 seconds
+but are very, very confusing, and I really think  we don't understand quantum mechanics at its  
+1:19:42
+1 hour, 19 minutes, 42 seconds
+deepest level. Okay, what's the problem? I think  the problem is that when we think about a quantum  
+1:19:49
+1 hour, 19 minutes, 49 seconds
+mechanical experiment, we separate the world into  the system that we're studying, which might be  
+1:19:56
+1 hour, 19 minutes, 56 seconds
+all of the rest of the world, and the apparatus  or the observer. We separate them, and we don't  
+1:20:02
+1 hour, 20 minutes, 2 seconds
+think of the apparatus and observer as part of  the system. We think of it as something which  
+1:20:08
+1 hour, 20 minutes, 8 seconds
+can interact with the system, but not as part of  the system. We separate the world in that way,  
+1:20:16
+1 hour, 20 minutes, 16 seconds
+and that's essential for the way we use quantum  mechanics. It's essential to make that separation.  
+1:20:25
+1 hour, 20 minutes, 25 seconds
+On the other hand, the detectors, the observers  really are part of the system. We need to be   able to describe in a single way both the system  we're operating on that we're studying, and the  
+1:20:35
+1 hour, 20 minutes, 35 seconds
+observers, and the detectors, and furthermore,  there can be multiple observers. Maybe there are  
+1:20:40
+1 hour, 20 minutes, 40 seconds
+even branches of the way it functions where there  are no observers. I think it's a separation into  
+1:20:48
+1 hour, 20 minutes, 48 seconds
+observers and system, which is artificial. It's  not really part of the world. The real world is  
+1:20:56
+1 hour, 20 minutes, 56 seconds
+everything is described by one set of principles  and equations. The observers and detectors and  
+1:21:04
+1 hour, 21 minutes, 4 seconds
+the system we're studying are all part of the  same system. When we use quantum mechanics,  
+1:21:09
+1 hour, 21 minutes, 9 seconds
+we almost invariably make a separation into  two distinct things. That's why we have this  
+1:21:18
+1 hour, 21 minutes, 18 seconds
+problem about collapse of the wave function.  It's not collapse of the wave function. It's   our detectors becoming entangled with the system  we're studying. I don't think we understand that  
+1:21:29
+1 hour, 21 minutes, 29 seconds
+yet. I don't feel I have this. Yeah. Well, the  many worlds people, you don't understand them,  
+Chapter 15: Problems with Many-Worlds Interpretation
+1:21:35
+1 hour, 21 minutes, 35 seconds
+or you don't think they're on the right track?  I have questions about it, which they can never  
+1:21:41
+1 hour, 21 minutes, 41 seconds
+answer. It's a technical question. There may be  some truth to it. I don't know. I don't understand  
+1:21:49
+1 hour, 21 minutes, 49 seconds
+it. What are the technical questions that you put  up to the many worlds proponents that they are  
+1:21:57
+1 hour, 21 minutes, 57 seconds
+unable to respond to? First of all, there's this  picture of branching pieces of the wave function,  
+1:22:06
+1 hour, 22 minutes, 6 seconds
+which branch and branch and branch. The way a  tree grows, if you go upward from the trunk,  
+1:22:14
+1 hour, 22 minutes, 14 seconds
+the trees grow, but the branches never come back  together again. Okay. That's the picture of the  
+1:22:26
+1 hour, 22 minutes, 26 seconds
+branching universe, according to the many worlds  idea. The universe is branches and branches.  
+1:22:32
+1 hour, 22 minutes, 32 seconds
+It's a probability tree. It's a decision tree.  Well, that's not correct. There's no question  
+1:22:41
+1 hour, 22 minutes, 41 seconds
+that the principles of quantum mechanics do  allow branches to grow back together again.  
+1:22:54
+1 hour, 22 minutes, 54 seconds
+So that's one. In fact, they're using the wrong  mathematics to describe this branching tree of  
+1:23:02
+1 hour, 23 minutes, 2 seconds
+possibilities. The other is a technical problem.  The measure problem? Yeah. There's a measure  
+1:23:14
+1 hour, 23 minutes, 14 seconds
+problem, but the question is, how many branches  emerge from each decision? From each decision,  
+1:23:23
+1 hour, 23 minutes, 23 seconds
+how many branches emerge? You usually think two  decisions. It was this thing or the other thing,  
+1:23:28
+1 hour, 23 minutes, 28 seconds
+but that's not correct. If the probabilities for  two things to happen are half and a half, then you  
+1:23:37
+1 hour, 23 minutes, 37 seconds
+can imagine the universe splits into two parts.  What if they're a quarter and three quarters? Do  
+1:23:43
+1 hour, 23 minutes, 43 seconds
+you require the universe splits into four parts,  one of which does one thing, three of which does  
+1:23:48
+1 hour, 23 minutes, 48 seconds
+the other thing? What if it's some irrational  number of the relative probabilities? Then  
+1:23:56
+1 hour, 23 minutes, 56 seconds
+the universe at each node has to split into an  infinite number of parts in order to accommodate  
+1:24:02
+1 hour, 24 minutes, 2 seconds
+irrational numbers. So there are technical  problems, and I don't dismiss the idea. I just say  
+1:24:12
+1 hour, 24 minutes, 12 seconds
+I don't think it's understood. My friend 't Hooft  dismisses the idea completely. He may be right. I  
+1:24:18
+1 hour, 24 minutes, 18 seconds
+don't know. 't Hooft is someone who you respect  greatly, and you think is an original thinker,  
+1:24:27
+1 hour, 24 minutes, 27 seconds
+and he has his deterministic, super-deterministic  quantum mechanics. What is your opinion on that? I  
+1:24:38
+1 hour, 24 minutes, 38 seconds
+understand where he's coming from. I understand  the question he's trying to address. I don't  
+1:24:46
+1 hour, 24 minutes, 46 seconds
+think I can dismiss what he says. It's a  very super-deterministic view of things.  
+1:24:55
+1 hour, 24 minutes, 55 seconds
+Most of the people I know dismiss it. They  think he's gone a little crazy. I don't. But  
+1:25:02
+1 hour, 25 minutes, 2 seconds
+I still think it's wrong. For reasons? I don't  know what's right. What use is there in saying  
+1:25:10
+1 hour, 25 minutes, 10 seconds
+I think he's wrong if I don't tell you at the  same time what I think? That's like the string   theorists. I'm not the string theorist. The  critics of string theory who say bad, bad, bad,  
+1:25:19
+1 hour, 25 minutes, 19 seconds
+bad, it's not the problem, but they don't give  you any positive idea of what might be right.  
+1:25:26
+1 hour, 25 minutes, 26 seconds
+Here, in criticizing both the many worlds  and 't Hooft, which is the opposite extreme,  
+1:25:31
+1 hour, 25 minutes, 31 seconds
+I don't have anything to offer which  is any better. Which line of thinking,  
+1:25:38
+1 hour, 25 minutes, 38 seconds
+which of these two almost diametrically  opposed lines of thinking may lead to some  
+1:25:43
+1 hour, 25 minutes, 43 seconds
+new and interesting way of thinking about things,  I can't say. It's almost useless for me to say,  
+1:25:53
+1 hour, 25 minutes, 53 seconds
+or for you to listen to me when I say I'm  skeptical about it. Well, respectfully,  
+1:26:02
+1 hour, 26 minutes, 2 seconds
+Professor, we can't claim that there are no other  contenders to string theory that are of quality  
+1:26:08
+1 hour, 26 minutes, 8 seconds
+if we don't examine the competitors. But I don't  know any competitors. I brought some up to you,  
+1:26:14
+1 hour, 26 minutes, 14 seconds
+like Peter Woit, or Garrett Lisi, or Latham,  Neal Turok. What is Peter Woit? If you look on  
+1:26:24
+1 hour, 26 minutes, 24 seconds
+the Internet, if you look on the archive, he has a  small number of papers which are bad. They're bad  
+1:26:32
+1 hour, 26 minutes, 32 seconds
+mathematics and bad physics. They're just bad. I  probably shouldn't say that. I probably shouldn't,  
+1:26:41
+1 hour, 26 minutes, 41 seconds
+but I'm going to say it anyway. He has  nothing to offer at all. I assure you  
+1:26:48
+1 hour, 26 minutes, 48 seconds
+that if he had something that was compelling  and interesting and that solved some problem,  
+1:26:55
+1 hour, 26 minutes, 55 seconds
+the physics community would notice him. I  looked at his papers. I was unimpressed,  
+1:27:05
+1 hour, 27 minutes, 5 seconds
+very unimpressed. Lisi, I can't understand.  I can't understand what he's doing. They're  
+1:27:11
+1 hour, 27 minutes, 11 seconds
+all dependent on some fancy mathematics that  I don't understand. I'm just being negative  
+1:27:20
+1 hour, 27 minutes, 20 seconds
+about these people. Maybe I shouldn't be. Who  knows? Maybe they have something. Personally,  
+1:27:28
+1 hour, 27 minutes, 28 seconds
+I found it very uninspiring what I've seen of  their papers. To think of them as competitors of  
+Chapter 16: Alternative Theories and Being Open to New Ideas
+1:27:38
+1 hour, 27 minutes, 38 seconds
+some... Loop gravity is another one. Loop gravity,  I think, is better motivated. Incidentally, do  
+1:27:56
+1 hour, 27 minutes, 56 seconds
+either of these people, Lisi or Woit, do they have  anything to say about gravity? Yes, Peter Woit  
+1:28:05
+1 hour, 28 minutes, 5 seconds
+does. What is he saying? He has something called  Euclidean twistor unification. The Euclidean  
+1:28:13
+1 hour, 28 minutes, 13 seconds
+space-time rotations become an internal... SO4  becomes SU(2) cross SU(2) under Wick rotation.  
+1:28:21
+1 hour, 28 minutes, 21 seconds
+That's some gravity-weak unification. Lisi, as  well, has gravity embedded with something that has  
+1:28:29
+1 hour, 28 minutes, 29 seconds
+the SU(3) cross SU(2) cross U1 as a supergroup.  A subgroup, sorry. He has a supergroup. Where is  
+1:28:36
+1 hour, 28 minutes, 36 seconds
+the gravity in SU(3) cross SU(2) cross U1...  I understand. I know you understand. SU(3)  
+1:28:40
+1 hour, 28 minutes, 40 seconds
+cross SU(2) cross U1 is the symmetry group  of the standard model of particle physics,  
+1:28:50
+1 hour, 28 minutes, 50 seconds
+excluding gravity. It does not address gravity.  How does this address gravity? He has SO(1,3) as  
+1:29:01
+1 hour, 29 minutes, 1 second
+well in there. And then, as far as I know, the  metric of space-time is the Cartan-Killing form   of E8. But it may have changed. Doesn't matter.  That's what it was at one point. Whatever that  
+1:29:11
+1 hour, 29 minutes, 11 seconds
+means. And he also has triality with E8. So he  has an explanation for the three fermions. Now,   the reason why I say this is because... No, no,  no. The three fermions have nothing to do with  
+1:29:21
+1 hour, 29 minutes, 21 seconds
+gravity. Not the three fermions. Well, I mean,  I'm not suggesting that the three generations   have something to do with gravity. Although it  could. I mean, who knows. But that's not what  
+1:29:30
+1 hour, 29 minutes, 30 seconds
+Lisi is saying. I think you have to dismiss what I  say about these people. Because I have not studied  
+1:29:36
+1 hour, 29 minutes, 36 seconds
+what they said in detail. It is possible that  somebody who is offbeat, and when I say offbeat,  
+1:29:43
+1 hour, 29 minutes, 43 seconds
+I mean not part of the standard consensus, might  be thinking something that is much deeper and  
+1:29:50
+1 hour, 29 minutes, 50 seconds
+smarter than I think. It is quite possible.  Maybe it's one of these two people. I don't  
+1:29:57
+1 hour, 29 minutes, 57 seconds
+know. So far, I would say that I haven't seen  anything which sparks any interest in me. That's  
+1:30:07
+1 hour, 30 minutes, 7 seconds
+all I can say. Sure. Loop gravity is a little  more interesting. It was based on some ideas,  
+1:30:13
+1 hour, 30 minutes, 13 seconds
+which at one time I thought might be interesting.  But it doesn't seem to have gone anywhere. It  
+1:30:23
+1 hour, 30 minutes, 23 seconds
+seems to be petering out, doesn't seem to have any  great success. I wouldn't be totally surprised if  
+1:30:36
+1 hour, 30 minutes, 36 seconds
+we discovered that some features of string theory  and so forth are consistent with some ideas from  
+1:30:42
+1 hour, 30 minutes, 42 seconds
+loop gravity. I think that's possible. So it's  possible. I studied it. Incidentally, I studied it  
+1:30:55
+1 hour, 30 minutes, 55 seconds
+many years ago. I was interested in it. It didn't  seem to go anywhere. It just seemed to peter out  
+1:31:04
+1 hour, 31 minutes, 4 seconds
+and end up nowhere. But that could change. But  you're perfectly right. We should certainly be on  
+1:31:14
+1 hour, 31 minutes, 14 seconds
+the lookout for ideas which are not the consensus.  We should be watching for them and not immediately  
+1:31:27
+1 hour, 31 minutes, 27 seconds
+dismiss them because they're not exactly the same  as the ideas that we've been pursuing. For sure,  
+1:31:31
+1 hour, 31 minutes, 31 seconds
+we should be doing that. So I would agree with  you about that. And maybe we haven't been diligent  
+1:31:41
+1 hour, 31 minutes, 41 seconds
+enough with some of these ideas. That's huge of  you to say. I mean, that's commendable. Thank you.  
+1:31:56
+1 hour, 31 minutes, 56 seconds
+That being said, I don't know any at the  present time that I find compelling. No,  
+1:32:04
+1 hour, 32 minutes, 4 seconds
+I think you should linger on that because I do  think that's extremely large of you to say. I've  
+1:32:11
+1 hour, 32 minutes, 11 seconds
+spoken to several other people who are part of  whatever this consensus is that's being referred  
+1:32:17
+1 hour, 32 minutes, 17 seconds
+to here, some string theory and so on. And many  of them have a derisive attitude toward not only  
+1:32:23
+1 hour, 32 minutes, 23 seconds
+loop quantum, which you did not just now display  that. Although you don't think it's on the right   track, it's not as if you're thinking that it's  illegitimate in some manner. No, I don't think  
+1:32:33
+1 hour, 32 minutes, 33 seconds
+it's illegitimate. No. I think there are separate  two things. I believe there are claims that were  
+1:32:42
+1 hour, 32 minutes, 42 seconds
+made which were illegitimate. Claims to be able  to do this or that which don't hold water. But the  
+1:32:52
+1 hour, 32 minutes, 52 seconds
+basic ideas, I think, are legitimate. I'm not done  complimenting you. Colleagues like Sean Carroll,  
+1:33:00
+1 hour, 33 minutes
+they- But Sean Carroll is not one of the people  who- No, he's not a string theorist, but he  
+1:33:06
+1 hour, 33 minutes, 6 seconds
+defends string theory as if he's one of them.  It's almost like the Stockholm syndrome. I don't   think there's anything wrong with naming people.  Their views are, first of all, their views are  
+1:33:17
+1 hour, 33 minutes, 17 seconds
+widely known. And second of all, it's important  to get their views out there. Yeah. Yeah. Look,  
+1:33:27
+1 hour, 33 minutes, 27 seconds
+you're right. Most of the people I know, and  that might even include myself to some extent,  
+1:33:33
+1 hour, 33 minutes, 33 seconds
+are derisive about a lot of these ideas. And  they're correct that there is a very strong  
+1:33:45
+1 hour, 33 minutes, 45 seconds
+skepticism about them, and maybe to some extent,  unfounded. We all know that. There's nothing  
+1:33:56
+1 hour, 33 minutes, 56 seconds
+hidden about that. The answer is I've looked  at them, and I don't find anything compelling  
+1:34:04
+1 hour, 34 minutes, 4 seconds
+about them. If you call that derision, yeah, I  am a little bit derisive. However, I would say  
+1:34:11
+1 hour, 34 minutes, 11 seconds
+maybe there are elements in those theories which  will come back, come back in some different form,  
+1:34:17
+1 hour, 34 minutes, 17 seconds
+which will connect better with the things which I  think are right. And that's a possibility, which  
+1:34:28
+1 hour, 34 minutes, 28 seconds
+I suspect most of my friends don't entertain.  Anyway, I think I've exhausted everything I can  
+1:34:37
+1 hour, 34 minutes, 37 seconds
+tell you. Okay, then let's just end with what  advice do you have for new people, new students  
+Chapter 17: Don't Listen to Old People
+1:34:44
+1 hour, 34 minutes, 44 seconds
+entering the field? There are many researchers  who watch this podcast, and many people who are   excited to go into physics and philosophy.  And even though you're not a philosopher,  
+1:34:53
+1 hour, 34 minutes, 53 seconds
+but let's just stick with math and physics, maybe  even just physics. First of all, the primary thing  
+1:35:01
+1 hour, 35 minutes, 1 second
+I would tell people is don't listen to old people.  Well, listen to them. But if you think you know  
+1:35:09
+1 hour, 35 minutes, 9 seconds
+something, or you think something is interesting,  and your older colleagues or your older teachers  
+1:35:15
+1 hour, 35 minutes, 15 seconds
+and so forth tell you it's uninteresting, it's  wrong, and so forth, or you think there's some  
+1:35:20
+1 hour, 35 minutes, 20 seconds
+reason to think it's right, don't be intimidated  by that. I have had the unfortunate experience of  
+1:35:30
+1 hour, 35 minutes, 30 seconds
+telling young people that I thought something was  wrong, and having them abandon it just before it  
+1:35:41
+1 hour, 35 minutes, 41 seconds
+became important. I was wrong. They were right.  They listened to me and lost the opportunity to  
+1:35:50
+1 hour, 35 minutes, 50 seconds
+do something very impactful, because they didn't  listen to me. So my advice is, first of all,  
+1:35:57
+1 hour, 35 minutes, 57 seconds
+don't listen to people when they say something  is wrong or impossible, if you think you have  
+1:36:02
+1 hour, 36 minutes, 2 seconds
+good reason to think it's right. That's the first  thing I would, possibly the most important thing  
+1:36:08
+1 hour, 36 minutes, 8 seconds
+I would say. What you should work on, I don't  know, because if I knew what to work on, I would  
+1:36:16
+1 hour, 36 minutes, 16 seconds
+work on it myself. So think for yourself. Don't  pay any attention to people who say something  
+1:36:26
+1 hour, 36 minutes, 26 seconds
+is impossible if you think it's possible, and  that's my main. And be curious. Well, don't be  
+1:36:36
+1 hour, 36 minutes, 36 seconds
+afraid. Don't be afraid. Follow your curiosity.  If your curiosity goes in some other direction  
+1:36:46
+1 hour, 36 minutes, 46 seconds
+than the direction that the current consensus  is pursuing, don't be afraid to pursue it,  
+1:36:56
+1 hour, 36 minutes, 56 seconds
+even though it potentially could, you know,  people worry about damaging their career by  
+1:37:04
+1 hour, 37 minutes, 4 seconds
+working on the wrong things. The wrong things  mean things that their elders and their more  
+1:37:12
+1 hour, 37 minutes, 12 seconds
+well-meant colleagues are not working on. They  feel if they want to get into physics or a job,  
+1:37:19
+1 hour, 37 minutes, 19 seconds
+so forth, they have to work on the  things that are currently being pursued,   even if they think, even if they know and  understand that other things may be more  
+1:37:30
+1 hour, 37 minutes, 30 seconds
+important. So think for yourself. Think for  yourself and don't be afraid to pursue it and  
+1:37:36
+1 hour, 37 minutes, 36 seconds
+follow your curiosity. That's my advice. And if  you don't think you can do that, you're probably  
+Chapter 18: Final Advice to Physicists
+1:37:42
+1 hour, 37 minutes, 42 seconds
+in the wrong field. Thank you, sir. You're  welcome. It was fun. It's wonderful to speak  
+1:37:49
+1 hour, 37 minutes, 49 seconds
+with you. Enjoyable afternoon. I appreciate that.  Okay. Take care. Bye-bye. Bye-bye. Several people  
+1:38:16
+1 hour, 38 minutes, 16 seconds
+ask me, hey, Curt, you've spoken to so many people  in the fields of theoretical physics, philosophy,  
+1:38:21
+1 hour, 38 minutes, 21 seconds
+and consciousness. What are your thoughts? While  I remain impartial in interviews, this substack  
+1:38:27
+1 hour, 38 minutes, 27 seconds
+is a way to peer into my present deliberations  on these topics. Also, thank you to our partner,  
+1:38:35
+1 hour, 38 minutes, 35 seconds
+The Economist. Firstly, thank you for watching.  Thank you for listening. If you haven't subscribed  
+1:38:42
+1 hour, 38 minutes, 42 seconds
+or clicked that like button, now is the time to  do so. Why? Because each subscribe, each like,  
+1:38:49
+1 hour, 38 minutes, 49 seconds
+helps YouTube push this content to more people  like yourself. Plus, it helps out Curt directly,  
+1:38:55
+1 hour, 38 minutes, 55 seconds
+a.k.a. me. I also found out last year that  external links count plenty toward the algorithm,   which means that whenever you share on Twitter,  say on Facebook, or even on Reddit, etc.,  
+1:39:06
+1 hour, 39 minutes, 6 seconds
+it shows YouTube, hey, people are talking about  this content outside of YouTube, which in turn  
+1:39:12
+1 hour, 39 minutes, 12 seconds
+greatly aids the distribution on YouTube. Thirdly,  there's a remarkably active Discord and subreddit  
+1:39:17
+1 hour, 39 minutes, 17 seconds
+for Theories of Everything, where people explicate  TOEs, they disagree respectfully about theories,  
+1:39:22
+1 hour, 39 minutes, 22 seconds
+and build, as a community, our own TOE. Links to  both are in the description. Fourthly, you should  
+1:39:28
+1 hour, 39 minutes, 28 seconds
+know this podcast is on iTunes, it's on Spotify,  it's on all of the audio platforms. All you have  
+1:39:34
+1 hour, 39 minutes, 34 seconds
+to do is type in Theories of Everything and you'll  find it. Personally, I gain from re-watching   lectures and podcasts. I also read in the comments  that, hey, TOE listeners also gain from replaying.  
+1:39:44
+1 hour, 39 minutes, 44 seconds
+So how about instead you re-listen on those  platforms, like iTunes, Spotify, Google Podcasts,   whichever podcast catcher you use. And finally,  if you'd like to support more conversations like  
+1:39:55
+1 hour, 39 minutes, 55 seconds
+this, more content like this, then do consider  visiting patreon.com slash CURTJAIMUNGAL and   donating with whatever you like. There's also  PayPal, there's also crypto, there's also just  
+1:40:05
+1 hour, 40 minutes, 5 seconds
+joining on YouTube. Again, keep in mind, it's  support from the sponsors and you that allow  
+1:40:10
+1 hour, 40 minutes, 10 seconds
+me to work on TOE full-time. You also get early  access to ad-free episodes, whether it's audio   or video. It's audio in the case of Patreon, video  in the case of YouTube. For instance, this episode  
+1:40:20
+1 hour, 40 minutes, 20 seconds
+that you're listening to right now was released  a few days earlier. Every dollar helps far more  
+1:40:25
+1 hour, 40 minutes, 25 seconds
+than you think. Either way, your viewership  is generosity enough. Thank you so much.

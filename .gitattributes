@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.pdf binary
+references/Interview/desitter_susskind.txt -text

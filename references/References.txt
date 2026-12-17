@@ -1,0 +1,101 @@
+[1] T. Jacobson and R. Parentani, Horizon entropy, Found. Phys. 33, 323–348 (2003). 10.1023/A:1023785123428. gr-qc/0302099.
+
+[2] G. W. Gibbons and S. W. Hawking, Cosmological event horizons, thermodynamics, and particle creation, Phys. Rev. D 15, 2738–2751 (1977). 10.1103/PhysRevD.15.2738.
+
+[3] L. Susskind, interview by C. Jaimungal, The Crisis in String Theory is Worse Than You Think | Leonard Susskind, Theories of Everything with Curt Jaimungal, 31 October 2024. Video and time-coded transcript, https://www.youtube.com/watch?v=2p_Hlm6aCok. Timestamps refer to the video edition. Expansion and holography, 02:36–03:20, 03:36–05:09 and 05:02–05:36. Boundaries and static patches, 05:22–08:18, especially 06:35–07:40 and 07:23–08:18. Interior volume, 1:05:05–1:07:29. Hidden information, 1:14:03–1:16:47. Observers, 1:19:49–1:21:29.
+
+[4] H. Arellano-Peña, Timeless Counterspace & Shadow Gravity—A Unified Framework: 4D-Counterduction, Foundational Consistency, and Cartographic Inquiry, preprint, version 2, 11 August 2026. 10.20944/preprints202511.1472.v2.
+
+[5] H. Arellano-Peña, The Metamathematical Extrinsic Constitutive Law: Origin–MIND, Ontological Closure, and Gravity as a Privileged Shadow Expression in TCGS–SEQUENTION, preprint, 19 August 2026. 10.13140/RG.2.2.19344.16648. ARETME.
+
+[6] H. Arellano-Peña, Logos as Source and Readability: 4D-Counterduction, John Scottus Eriugena, Mind, Nature, and the Extrinsic Constitutive Law in TCGS–SEQUENTION, preprint, 12 August 2026. 10.13140/RG.2.2.31950.01601. ARELAS-3.
+
+[7] H. Arellano-Peña, No Final Map: Non-Exhaustive Commensurability, Empirical Anchors, and the Present Epistemic Status of TCGS–SEQUENTION, preprint, August 2026. 10.13140/RG.2.2.10152.74240. ARENFM.
+
+[8] A. S. Friedman, D. I. Kaiser and J. Gallicchio, The shared causal pasts and futures of cosmological events, Phys. Rev. D 88, 044038 (2013). 10.1103/PhysRevD.88.044038. 1305.3943.
+
+[9] A. Kent, Quantum tasks in Minkowski space, Class. Quantum Grav. 29, 224013 (2012). 10.1088/0264-9381/29/22/224013. 1204.4022.
+
+[10] P. Hayden and A. May, Localizing and excluding quantum information; or, how to share a quantum secret in spacetime, Quantum 3, 196 (2019). 10.22331/q-2019-10-24-196. 1806.04154.
+
+[11] J. Tripodo, When can one observer hear everyone? Causal Helly numbers, and a vacuum universe where they never settle, Hexagon preprint 2612.00112v1, 1 December 2026. https://hexagonmath.org/2612.00112v1.
+
+[12] K. Fischer and B. Gärtner, The smallest enclosing ball of balls: Combinatorial structure and algorithms, Int. J. Comput. Geom. Appl. 14, 341–378 (2004). 10.1142/S0218195904001500.
+
+[13] H. Anai, F. Chazal, M. Glisse, Y. Ike, H. Inakoshi, R. Tinarrage and Y. Umeda, DTM-based filtrations, in 35th International Symposium on Computational Geometry, LIPIcs 129, 58:1–58:15 (2019). 10.4230/LIPIcs.SoCG.2019.58. 1811.04757.
+
+[14] R. W. Hamming, Error detecting and error correcting codes, Bell Syst. Tech. J. 29, 147–160 (1950). 10.1002/j.1538-7305.1950.tb00463.x.
+
+[15] A. Lenz, R. Bitar, A. Wachter-Zeh and E. Yaakobi, Function-correcting codes, IEEE Trans. Inf. Theory 69, 5604–5618 (2023). 10.1109/TIT.2023.3279768. 2102.03094.
+
+[16] M. Abellanas, F. Hurtado, C. Icking, R. Klein, E. Langetepe, L. Ma, B. Palop and V. Sacristán, Smallest color-spanning objects, in Algorithms—ESA 2001, Lecture Notes in Computer Science 2161, 278–289 (2001). 10.1007/3-540-44676-1_23.
+
+[17] I. Mantas, E. Papadopoulou, R. I. Silveira and Z. Wang, The farthest color Voronoi diagram in the plane, Algorithmica 87, 1393–1419 (2025). 10.1007/s00453-025-01311-1.
+
+[18] S. Banerjee, N. Misra and S. C. Nandy, Color spanning objects: Algorithms and hardness results, Discrete Appl. Math. 280, 14–22 (2020). 10.1016/j.dam.2018.02.014.
+
+[19] B. Grünbaum, A variant of Helly's theorem, Proc. Amer. Math. Soc. 11, 517–522 (1960). University of Washington archive.
+
+[20] L. Danzer, B. Grünbaum and V. Klee, Helly's theorem and its relatives, in Convexity, Proc. Sympos. Pure Math. 7, 101–180 (1963). 10.1090/pspum/007/0157289.
+
+[21] M. Langberg and L. J. Schulman, Contraction and expansion of convex sets, Discrete Comput. Geom. 42, 594–614 (2009). 10.1007/s00454-009-9214-y.
+
+[22] L. Susskind, The world as a hologram, J. Math. Phys. 36, 6377–6396 (1995). 10.1063/1.531249. hep-th/9409089.
+
+[23] J. Maldacena, The large-N limit of superconformal field theories and supergravity, Int. J. Theor. Phys. 38, 1113–1133 (1999). 10.1023/A:1026654312961. hep-th/9711200.
+
+[24] M. Spradlin, A. Strominger and A. Volovich, Les Houches Lectures on de Sitter Space, lecture notes, 2001. hep-th/0110007v2.
+
+[25] L. Susskind, De Sitter holography: Fluctuations, anomalous symmetry, and wormholes, Universe 7, 464 (2021). 10.3390/universe7120464. 2106.03964.
+
+[26] A. Strominger, The dS/CFT correspondence, J. High Energy Phys. 10, 034 (2001). 10.1088/1126-6708/2001/10/034. hep-th/0106113.
+
+[27] L. Dyson, J. Lindesay and L. Susskind, Is there really a de Sitter/CFT duality? J. High Energy Phys. 08, 045 (2002). 10.1088/1126-6708/2002/08/045. hep-th/0202163.
+
+[28] V. Chandrasekaran, R. Longo, G. Penington and E. Witten, An algebra of observables for de Sitter space, J. High Energy Phys. 02, 082 (2023). 10.1007/JHEP02(2023)082. 2206.10780.
+
+[29] E. Witten, Algebras, regions, and observers, in String-Math 2022, Proc. Sympos. Pure Math. 107, 247–276 (2024). 10.1090/pspum/107/01954. 2303.02837.
+
+[30] B. Chen and J. Xu, An algebra for covariant observers in de Sitter space, J. High Energy Phys. 09, 240 (2026). 10.1007/JHEP09(2026)240.
+
+[31] M. Abdul Karim et al. (DESI Collaboration), DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological constraints, Phys. Rev. D 112, 083515 (2025). 10.1103/tr6y-kpc6. 2503.14738.
+
+[32] G. F. R. Ellis and J.-P. Uzan, Causal structures in inflation, C. R. Physique 16, 928–947 (2015). 10.1016/j.crhy.2015.07.005. 1612.01084.
+
+[33] H. Arellano-Peña, Relational Clocks, Boundary Consistency, and Finite Accessibility in TCGS–SEQUENTION, preprint, 26 November 2026. ARERCB.
+
+[34] H. Arellano-Peña, Hawking Evaporation and Atemporal Source Identity: Consistency Conditions, a Conditional Burst Model, and Information in TCGS–SEQUENTION, preprint, 16 October 2026. AREHEA.
+
+[35] D. Blackwell, Equivalent comparisons of experiments, Ann. Math. Statist. 24, 265–272 (1953). 10.1214/aoms/1177729032.
+
+[36] C. E. Shannon, A mathematical theory of communication, Bell Syst. Tech. J. 27, 379–423 and 623–656 (1948). 10.1002/j.1538-7305.1948.tb01338.x and 10.1002/j.1538-7305.1948.tb00917.x.
+
+[37] H. Arellano-Peña, Thermodynamic Accessibility and Hidden-State Structure in TCGS–SEQUENTION: Environmental Memory, Epistemic Information, and an Exact Finite-Time Work Law, preprint, 2 November 2026. ARETAA.
+
+[38] W. G. Unruh, Notes on black-hole evaporation, Phys. Rev. D 14, 870–892 (1976). 10.1103/PhysRevD.14.870.
+
+[39] C. J. Fewster, B. A. Juárez-Aubry and J. Louko, Waiting for Unruh, Class. Quantum Grav. 33, 165003 (2016). 10.1088/0264-9381/33/16/165003. 1605.01316.
+
+[40] L. Susskind, L. Thorlacius and J. Uglum, The stretched horizon and black hole complementarity, Phys. Rev. D 48, 3743–3761 (1993). 10.1103/PhysRevD.48.3743. hep-th/9306069.
+
+[41] A. Almheiri, D. Marolf, J. Polchinski and J. Sully, Black holes: Complementarity or firewalls? J. High Energy Phys. 02, 062 (2013). 10.1007/JHEP02(2013)062. 1207.3123.
+
+[42] D. Harlow and P. Hayden, Quantum computation vs. firewalls, J. High Energy Phys. 06, 085 (2013). 10.1007/JHEP06(2013)085. 1301.4504.
+
+[43] M. Christodoulou and C. Rovelli, How big is a black hole? Phys. Rev. D 91, 064046 (2015). 10.1103/PhysRevD.91.064046. 1411.2854.
+
+[44] D. Stanford and L. Susskind, Complexity and shock wave geometries, Phys. Rev. D 90, 126007 (2014). 10.1103/PhysRevD.90.126007. 1406.2678.
+
+[45] L. Susskind, More About the Spontaneous Breaking of Time Reversal in de Sitter Space, preprint, version 2, 6 January 2026. 2601.01666v2.
+
+[46] S. C. Whitmore and W. Zimmermann, Jr., Observation of quantized circulation in superfluid helium, Phys. Rev. 166, 181–196 (1968). 10.1103/PhysRev.166.181.
+
+[47] R. E. Packard, The role of the Josephson-Anderson equation in superfluid helium, Rev. Mod. Phys. 70, 641–651 (1998). 10.1103/RevModPhys.70.641.
+
+[48] H. Arellano-Peña, Quantized Vortex Filaments as Sections of a Reciprocal Two-Current: Circulation, sectional transport, and the helium-4 transfer test in TCGS–SEQUENTION, preprint, version 2, 3 December 2026. AREQVF.
+
+[49] R. M. Karp, Reducibility among combinatorial problems, in Complexity of Computer Computations, R. E. Miller, J. W. Thatcher and J. D. Bohlinger (eds.), 85–103 (1972). 10.1007/978-1-4684-2001-2_9.
+
+[50] R. M. Dudley, Metric entropy of some classes of sets with differentiable boundaries, J. Approx. Theory 10, 227–236 (1974). 10.1016/0021-9045(74)90120-8.
+
+[51] S. Har-Peled and M. Jones, Proof of Dudley's Convex Approximation, preprint, version 3, 11 June 2024. 1912.01977v3.

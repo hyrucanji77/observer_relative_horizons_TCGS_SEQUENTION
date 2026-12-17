@@ -1,0 +1,23 @@
+Decoding   4032 exhaustive target/subset/budget tests passed. C suffices on the parity image and fails on the full word set.
+Cyclic     315 full and reduced radii passed for n=2..10, q=1..5. Opposite margins = h/4.
+Delay      Full parity 8/16 at 1.25h, 16/16 at 1.75h. All four three-label tasks pass at 1.25h.
+Geometry   Unit-side face and tetrahedron radii 0.577350, 0.612372. All binary triangle calibrations checked.
+Grid       Both envelope bounds passed for 0 < h <= 1/40. Far bound 0.985847, c0 = 1.08253e-10.
+Clocks     d/R = 0.8, H*delay = 0.510826, frequency ratio = 0.60, table = Y Y Y Y N
+Clocks     d/R = 1.4, H*delay = 1.203973, frequency ratio = 0.30, table = N Y N N N
+Statistics Bayes risk single = 0.50, joint = 0.14. Entropy = 0.0560 vs log count = 0.6931 nats.
+Original   c0 = 1.082531755e-10. At delta = 3/4000 the lower bound is 0.2566 k. Central groups per copy: 27 in the cube, 33 in the ball.
+Refined    Lower coefficient 0.0100831160 > 0.01. BCC upper coefficient 1.4635030690.
+Endpoint   142,222,223 <= M(6, 3/4000) <= 20,814,265,870 (using 0.01 for the lower coefficient).
+Volume     Unrounded volume gives M >= 143,404,318. Guard radius supremum 0.624195795.
+Lattice    Two counts give 145,138,925 necessary central groups. 145,138,925 <= M(6, 3/4000) <= 20,814,265,870.
+Carrier    rho/L = 0.5. Raw C = (0, 0, 1, 1), parity C = 0011.
+Carrier    rho/L = 1.5. Raw C = (0, 1, 1, 2), parity C = 0110.
+Carrier    192 winding checks and 96 decoder checks passed. Eight timing comparisons passed.
+Images     Four common inputs. Two four-word images. The third bit changes exactly when m2 = 1.
+Corridor   768 radii/clearance tests passed, including tangencies.
+Extension  15474 finite loss-count cases passed. Physical extendibility is an assumption of this check.
+Supports   144 weighted-line tasks agree with exhaustive search. Four-site tetrahedral support checked.
+Simplex    Coefficients 0.162073006 and 0.041956769. M(6, 3/4000) >= 298,359,249.
+Pairs      Planar convexification, outer approximation, and saddle inequalities passed.
+All checks passed.
