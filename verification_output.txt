@@ -20,4 +20,8 @@ Extension  15474 finite loss-count cases passed. Physical extendibility is an as
 Supports   144 weighted-line tasks agree with exhaustive search. Four-site tetrahedral support checked.
 Simplex    Coefficients 0.162073006 and 0.041956769. M(6, 3/4000) >= 298,359,249.
 Pairs      Planar convexification, outer approximation, and saddle inequalities passed.
+Records    196 obstructed map/target pairs. All 4096 two-record recovery tests passed.
+Sky        729 illustrative matrices, 2187 contrast tests and 8748 gain tests passed.
+Example    Sharp errors 2, 2, 0 for two rows, a redundant row, and an informative row, respectively.
+Precision  561 response/noise pairs passed, including zero response, zero noise and equality at the threshold.
 All checks passed.

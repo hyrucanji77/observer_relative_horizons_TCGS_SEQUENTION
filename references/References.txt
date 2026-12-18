@@ -99,3 +99,25 @@
 [50] R. M. Dudley, Metric entropy of some classes of sets with differentiable boundaries, J. Approx. Theory 10, 227–236 (1974). 10.1016/0021-9045(74)90120-8.
 
 [51] S. Har-Peled and M. Jones, Proof of Dudley's Convex Approximation, preprint, version 3, 11 June 2024. 1912.01977v3.
+
+[52] D. Malament, Observationally indistinguishable space-times, in Foundations of Space-Time Theories, Minnesota Studies in the Philosophy of Science, vol. VIII, J. Earman, C. Glymour and J. Stachel (eds.), University of Minnesota Press, Minneapolis, 61–80 (1977).
+
+[53] J. B. Manchak, Can we know the global structure of spacetime? Stud. Hist. Philos. Mod. Phys. 40, 53–56 (2009). 10.1016/j.shpsb.2008.07.004.
+
+[54] G. F. R. Ellis, S. D. Nel, R. Maartens, W. R. Stoeger and A. P. Whitman, Ideal observational cosmology, Phys. Rep. 124, 315–417 (1985). 10.1016/0370-1573(85)90030-4.
+
+[55] A. P. S. Yadav and B. D. Wandelt, CMB tomography: Reconstruction of adiabatic primordial scalar potential using temperature and polarization maps, Phys. Rev. D 71, 123004 (2005). 10.1103/PhysRevD.71.123004. astro-ph/0505386.
+
+[56] Planck Collaboration, Planck 2015 results. XVII. Constraints on primordial non-Gaussianity, Astron. Astrophys. 594, A17 (2016). 10.1051/0004-6361/201525836. 1502.01592.
+
+[57] L. Knox, Determination of inflationary observables by cosmic microwave background anisotropy experiments, Phys. Rev. D 52, 4307 (1995). 10.1103/PhysRevD.52.4307. astro-ph/9504054.
+
+[58] M. Kamionkowski and A. Loeb, Getting around cosmic variance, Phys. Rev. D 56, 4511 (1997). 10.1103/PhysRevD.56.4511. astro-ph/9703118.
+
+[59] E. F. Bunn, Probing the Universe on gigaparsec scales with remote cosmic microwave background quadrupole measurements, Phys. Rev. D 73, 123517 (2006). 10.1103/PhysRevD.73.123517. astro-ph/0603271.
+
+[60] L. R. Abramo and H. S. Xavier, Real space tomography of the primordial Universe with cluster polarization, Phys. Rev. D 75, 101302(R) (2007). 10.1103/PhysRevD.75.101302. astro-ph/0612193.
+
+[61] H. Arellano, Source–Shadow Geometry of TCGS–SEQUENTION: Gravito-Capillary Foams, a Retrocausal Non-Local Foliation, and a Disciplined Cartographic Program for Cluster Offsets, Cosmic Anisotropy, and Biological Invariants, preprint, version 3.0, June 2026. ResearchGate 397427092.
+
+[62] C. A. Micchelli and T. J. Rivlin, A survey of optimal recovery, in Optimal Estimation in Approximation Theory, C. A. Micchelli and T. J. Rivlin (eds.), Plenum Press, New York, 1–54 (1977). 10.1007/978-1-4684-2388-4_1.

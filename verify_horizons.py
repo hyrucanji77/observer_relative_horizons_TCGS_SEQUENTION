@@ -2,7 +2,7 @@
 """Reproduce finite examples in Observer-relative horizons and constitutive
 accessibility in TCGS–SEQUENTION. Run with Python 3.9+ (standard library only).
 
-Use --v1, --v2 or --v31 to reproduce the respective earlier verification output.
+Use --v1, --v2, --v31 or --v32 to reproduce the respective earlier verification output.
 
 Copyright © 2026 Henry Arellano-Peña. Licensed under CC BY 4.0.
 https://creativecommons.org/licenses/by/4.0/
@@ -653,6 +653,148 @@ def verify_pairs():
 
 
 
+def check_complete_records():
+    """Verify factorization, pooling and the binary decision bound on four inputs."""
+    records = tuple(cube(4))  # all binary-valued maps on four alternatives
+    binary_rules = tuple(cube(2))
+    total = blocked = 0
+    for r in records:
+        recover = {tuple(rule[t] for t in r) for rule in binary_rules}
+        for post in binary_rules:
+            gr = tuple(post[t] for t in r)
+            after = {tuple(rule[t] for t in gr) for rule in binary_rules}
+            require(after <= recover, "no new answer from processing")
+        for f in records:
+            collisions = [(i, j) for i, j in combinations(range(4), 2)
+                          if r[i] == r[j] and f[i] != f[j]]
+            require(bool(collisions) == (f not in recover), "factorization")
+            if collisions:
+                blocked += 1
+                # On a cross-answer pair the same Bernoulli law must serve both.
+                require(min(max(p, 1-p) for p in (Q(j, 10) for j in range(11)))
+                        == Q(1, 2), "binary minimax probability")
+            for s in records:
+                joint = tuple(2*x + y for x, y in zip(r, s))
+                exact = any(tuple(rule[t] for t in joint) == f for rule in records)
+                require(exact == all(s[i] != s[j] for i, j in collisions),
+                        "target-specific augmentation")
+                total += 1
+    require((blocked, total) == (196, 4096), "counts for binary records")
+    print(f"Records    {blocked} obstructed map/target pairs. "
+          f"All {total} two-record recovery tests passed.")
+
+
+def check_sky_response():
+    """Check the linear algebra with rational test matrices, not fitted CMB data."""
+    def dot3(x, y):
+        return sum(a*b for a, b in zip(x, y))
+
+    def minus(x, y):
+        return tuple(a-b for a, b in zip(x, y))
+
+    def scale(k, u):
+        return tuple(k*a for a in u)
+
+    def cross(x, y):
+        return tuple(x[i]*y[j]-x[j]*y[i] for i, j in ((1, 2), (2, 0), (0, 1)))
+
+    def sq(x):
+        return dot3(x, x)
+
+    def project(x, d):
+        return scale(Q(dot3(x, d), sq(d)), d) if sq(d) else (0, 0, 0)
+
+    def residual(x, directions):
+        for d in directions:
+            x = minus(x, project(x, d))
+        return x
+
+    def row_basis(rows):
+        basis = []
+        for row in rows:
+            r = residual(row, basis)
+            if sq(r):
+                basis.append(r)
+        return basis
+
+    axes = ((1, 0, 0), (0, 1, 0), (0, 0, 1))
+    ranks = Counter()
+    gains = contrasts = 0
+    for p, q in product(product((-1, 0, 1), repeat=3), repeat=2):
+        rows = (p, q)
+        basis = row_basis(rows)
+        ranks[len(basis)] += 1
+        normal = cross(p, q)
+        line = p if sq(p) else q
+        if sq(normal):
+            n = normal
+        elif sq(line):
+            n = next(cross(line, a) for a in axes if sq(cross(line, a)))
+        else:
+            n = axes[0]
+        require(sq(n) > 0 and not dot3(p, n) and not dot3(q, n),
+                "nonzero invisible profile")
+        for w in axes:
+            u = residual(w, basis)
+            # Independent projection by rank, using the cross product in rank two.
+            direct = project(w, normal) if sq(normal) else minus(w, project(w, line))
+            require(direct == u, "projection by rank")
+            require(all(not dot3(u, x) for x in rows), "two equal records")
+            require(dot3(w, u) == sq(u), "antipodal lower bound")
+            require(not sq(residual(minus(w, u), basis)), "attaining row estimator")
+            contrasts += 1
+            for s in (p, (1, 1, 0), (1, 0, 1), (0, 1, -1)):
+                v = residual(s, basis)
+                predicted = Q(dot3(u, v)**2, sq(v)) if sq(v) else Q(0)
+                updated = residual(w, row_basis((s, p, q)))
+                require(sq(u)-sq(updated) == predicted, "gain per squared radius")
+                gains += 1
+    require(ranks == Counter({0: 1, 1: 104, 2: 624}), "matrix rank counts")
+    # The article's worked example uses radius squared 6.
+    t, e = (1, 1, 1), (0, 1, 2)
+    n, w = (1, -2, 1), (0, 1, 0)
+    for sign in (1, -1):
+        a = scale(sign, n)
+        require(sq(a) == 6 and (dot3(t, a), dot3(e, a)) == (0, 0)
+                and dot3(w, a) == -2*sign, "worked pair")
+    for extra, error2 in (((), 4), (((1, 2, 3),), 4), (((1, 0, 1),), 0)):
+        require(6*sq(residual(w, row_basis((t, e)+extra))) == error2,
+                "exact worst-case error")
+    require(minus(t, (1, 0, 1)) == w, "exact added-channel decoder")
+    print(f"Sky        {sum(ranks.values())} illustrative matrices, "
+          f"{contrasts} contrast tests and {gains} gain tests passed.")
+    print("Example    Sharp errors 2, 2, 0 for two rows, a redundant row, "
+          "and an informative row, respectively.")
+
+    # Bound sharpness via two profiles with identical perturbed measurements.
+    cases = 0
+    for epsilon, nu in product((Q(k, 8) for k in range(-16, 17)),
+                                (Q(j, 8) for j in range(17))):
+        sharp = min(Q(2), nu/abs(epsilon)) if epsilon else Q(2)
+        t = sharp/2
+        reports = []
+        for sign in (-1, 1):
+            a = scale(sign*t, n)
+            noise = -2*epsilon*sign*t
+            require(sq(a) <= 6 and abs(noise) <= nu, "allowed witness")
+            y1, y2 = dot3((1, 1, 1), a), dot3((0, 1, 2), a)
+            z = y1+y2+epsilon*(a[0]+a[2])+noise
+            reports.append((y1, y2, z))
+            require(abs(a[1]) == sharp, "sharp endpoints")
+        require(reports == [(0, 0, 0)]*2, "colliding reports")
+        # Test the attaining rule on small integer profiles and both noise signs.
+        for a in ((1, -2, 1), (0, 1, 0), (2, 1, -1), (-1, 1, 2)):
+            y1, y2 = sum(a), a[1]+2*a[2]
+            for noise in (-nu, nu):
+                z = y1+y2+epsilon*(a[0]+a[2])+noise
+                estimate = (y1-(z-y1-y2)/epsilon
+                            if epsilon and nu < 2*abs(epsilon) else Q(y1, 3))
+                require(abs(estimate-a[1]) <= sharp, "attaining rule")
+        cases += 1
+    print(f"Precision  {cases} response/noise pairs passed, including zero response, "
+          "zero noise and equality at the threshold.")
+
+
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
@@ -663,6 +805,8 @@ if __name__ == "__main__":
                           help="Reproduce the checks and output of the second edition.")
     versions.add_argument("--v31", action="store_true",
                           help="Reproduce the verification output of version 3.1.")
+    versions.add_argument("--v32", action="store_true",
+                          help="Reproduce the verification output of version 3.2.")
     args = parser.parse_args()
     check_decoding(legacy=args.v1 or args.v2)
     check_cyclic()
@@ -680,4 +824,7 @@ if __name__ == "__main__":
         verify_support_search()
         verify_simplex()
         verify_pairs()
+        if not args.v32:
+            check_complete_records()
+            check_sky_response()
     print("All checks passed.")
